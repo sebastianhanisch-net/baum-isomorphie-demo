@@ -1,0 +1,5642 @@
+{
+ "meta": {
+  "reihe1": 200392,
+  "reihe2": 300392,
+  "pruefungen": 369,
+  "fehler": 0,
+  "grenze_frei": 200000,
+  "grenze_haerte": 3000000
+ },
+ "enum": [
+  {
+   "n": 1,
+   "wurzelbaeume": 1,
+   "gestalten": 1,
+   "asymmetrisch": 1
+  },
+  {
+   "n": 2,
+   "wurzelbaeume": 1,
+   "gestalten": 1,
+   "asymmetrisch": 0
+  },
+  {
+   "n": 3,
+   "wurzelbaeume": 2,
+   "gestalten": 1,
+   "asymmetrisch": 0
+  },
+  {
+   "n": 4,
+   "wurzelbaeume": 4,
+   "gestalten": 2,
+   "asymmetrisch": 0
+  },
+  {
+   "n": 5,
+   "wurzelbaeume": 9,
+   "gestalten": 3,
+   "asymmetrisch": 0
+  },
+  {
+   "n": 6,
+   "wurzelbaeume": 20,
+   "gestalten": 6,
+   "asymmetrisch": 0
+  },
+  {
+   "n": 7,
+   "wurzelbaeume": 48,
+   "gestalten": 11,
+   "asymmetrisch": 1
+  },
+  {
+   "n": 8,
+   "wurzelbaeume": 115,
+   "gestalten": 23,
+   "asymmetrisch": 1
+  },
+  {
+   "n": 9,
+   "wurzelbaeume": 286,
+   "gestalten": 47,
+   "asymmetrisch": 3
+  },
+  {
+   "n": 10,
+   "wurzelbaeume": 719,
+   "gestalten": 106,
+   "asymmetrisch": 6
+  },
+  {
+   "n": 11,
+   "wurzelbaeume": 1842,
+   "gestalten": 235,
+   "asymmetrisch": 15
+  },
+  {
+   "n": 12,
+   "wurzelbaeume": 4766,
+   "gestalten": 551,
+   "asymmetrisch": 29
+  },
+  {
+   "n": 13,
+   "wurzelbaeume": 12486,
+   "gestalten": 1301,
+   "asymmetrisch": 67
+  },
+  {
+   "n": 14,
+   "wurzelbaeume": 32973,
+   "gestalten": 3159,
+   "asymmetrisch": 139
+  }
+ ],
+ "exakt": {
+  "2": {
+   "a": 0,
+   "t": 1
+  },
+  "3": {
+   "a": 0,
+   "t": 1
+  },
+  "4": {
+   "a": 0,
+   "t": 2
+  },
+  "5": {
+   "a": 0,
+   "t": 3
+  },
+  "6": {
+   "a": 0,
+   "t": 6
+  },
+  "7": {
+   "a": 1,
+   "t": 11
+  },
+  "8": {
+   "a": 1,
+   "t": 23
+  },
+  "9": {
+   "a": 3,
+   "t": 47
+  },
+  "10": {
+   "a": 6,
+   "t": 106
+  },
+  "11": {
+   "a": 15,
+   "t": 235
+  },
+  "12": {
+   "a": 29,
+   "t": 551
+  },
+  "13": {
+   "a": 67,
+   "t": 1301
+  },
+  "14": {
+   "a": 139,
+   "t": 3159
+  },
+  "15": {
+   "a": 310,
+   "t": 7741
+  },
+  "16": {
+   "a": 667,
+   "t": 19320
+  },
+  "17": {
+   "a": 1480,
+   "t": 48629
+  },
+  "18": {
+   "a": 3244,
+   "t": 123867
+  },
+  "19": {
+   "a": 7241,
+   "t": 317955
+  },
+  "20": {
+   "a": 16104,
+   "t": 823065
+  },
+  "21": {
+   "a": 36192,
+   "t": 2144505
+  },
+  "22": {
+   "a": 81435,
+   "t": 5623756
+  },
+  "23": {
+   "a": 184452,
+   "t": 14828074
+  },
+  "24": {
+   "a": 418870,
+   "t": 39299897
+  },
+  "25": {
+   "a": 955860,
+   "t": 104636890
+  },
+  "26": {
+   "a": 2187664,
+   "t": 279793450
+  },
+  "27": {
+   "a": 5025990,
+   "t": 751065460
+  },
+  "28": {
+   "a": 11580130,
+   "t": 2023443032
+  },
+  "29": {
+   "a": 26765230,
+   "t": 5469566585
+  },
+  "30": {
+   "a": 62027433,
+   "t": 14830871802
+  },
+  "31": {
+   "a": 144133676,
+   "t": 40330829030
+  },
+  "32": {
+   "a": 335731381,
+   "t": 109972410221
+  },
+  "33": {
+   "a": 783859852,
+   "t": 300628862480
+  },
+  "34": {
+   "a": 1834104934,
+   "t": 823779631721
+  },
+  "35": {
+   "a": 4300433063,
+   "t": 2262366343746
+  },
+  "36": {
+   "a": 10102854473,
+   "t": 6226306037178
+  },
+  "37": {
+   "a": 23778351222,
+   "t": 17169677490714
+  },
+  "38": {
+   "a": 56063415268,
+   "t": 47436313524262
+  },
+  "39": {
+   "a": 132404269770,
+   "t": 131290543779126
+  },
+  "40": {
+   "a": 313192795443,
+   "t": 363990257783343
+  },
+  "41": {
+   "a": 741954027808,
+   "t": 1010748076717151
+  },
+  "42": {
+   "a": 1760217072440,
+   "t": 2810986483493475
+  },
+  "43": {
+   "a": 4181684841136,
+   "t": 7828986221515605
+  },
+  "44": {
+   "a": 9947298832729,
+   "t": 21835027912963086
+  },
+  "45": {
+   "a": 23692071741721,
+   "t": 60978390985918906
+  },
+  "46": {
+   "a": 56496481503597,
+   "t": 170508699155987862
+  },
+  "47": {
+   "a": 134877159232596,
+   "t": 477355090753926460
+  },
+  "48": {
+   "a": 322354275456586,
+   "t": 1337946100045842285
+  },
+  "49": {
+   "a": 771235784379267,
+   "t": 3754194185716399992
+  },
+  "50": {
+   "a": 1847061716602832,
+   "t": 10545233702911509534
+  },
+  "51": {
+   "a": 4427912354056865,
+   "t": 29650945107763261531
+  },
+  "52": {
+   "a": 10624874980391799,
+   "t": 83453838443384019701
+  },
+  "53": {
+   "a": 25517645131687122,
+   "t": 235105687101888719584
+  },
+  "54": {
+   "a": 61338745273713806,
+   "t": 662938933002209627441
+  },
+  "55": {
+   "a": 147568299762168139,
+   "t": 1870953015095482429652
+  },
+  "56": {
+   "a": 355305746318068073,
+   "t": 5284664207525664213829
+  },
+  "57": {
+   "a": 856150507960919449,
+   "t": 14939085337180746355566
+  },
+  "58": {
+   "a": 2064548638254155021,
+   "t": 42263974955306727781419
+  },
+  "59": {
+   "a": 4982143147541053415,
+   "t": 119658805094937105691820
+  },
+  "60": {
+   "a": 12031309070469490361,
+   "t": 339028211512423891688777
+  },
+  "61": {
+   "a": 29074027230387148321,
+   "t": 961243233639785344919176
+  },
+  "62": {
+   "a": 70304583043515016662,
+   "t": 2727262741095797582221596
+  },
+  "63": {
+   "a": 170113653449001162453,
+   "t": 7742965484889942077995284
+  },
+  "64": {
+   "a": 411872859356029895982,
+   "t": 21997089323359313345245965
+  },
+  "65": {
+   "a": 997809003734728588808,
+   "t": 62530511740700762556497214
+  },
+  "66": {
+   "a": 2418711376286055553372,
+   "t": 177860429663307725889568506
+  },
+  "67": {
+   "a": 5866317376681429031767,
+   "t": 506196780047997923896917090
+  },
+  "68": {
+   "a": 14235894660231834929952,
+   "t": 1441466514390993079627089660
+  },
+  "69": {
+   "a": 34564860813656287383746,
+   "t": 4107027983726675748574105451
+  },
+  "70": {
+   "a": 83967093734664081342257,
+   "t": 11707975085109065447981840723
+  },
+  "71": {
+   "a": 204080446768331152431555,
+   "t": 33393376702424236289672201975
+  },
+  "72": {
+   "a": 496255805438708005519633,
+   "t": 95292117715257766905774917747
+  },
+  "73": {
+   "a": 1207302068215796380446416,
+   "t": 272060601835578553646260100204
+  },
+  "74": {
+   "a": 2938507973863363429410382,
+   "t": 777106520339207273555977107291
+  },
+  "75": {
+   "a": 7155385769660672749363666,
+   "t": 2220731733613705624556577459989
+  },
+  "76": {
+   "a": 17431283177943398039830157,
+   "t": 6349023566288361498460378262949
+  },
+  "77": {
+   "a": 42482578028872582906184605,
+   "t": 18159669233225554314045397809352
+  },
+  "78": {
+   "a": 103579266822213752713225231,
+   "t": 51962991177347038094292652008233
+  },
+  "79": {
+   "a": 252644999536537348025064010,
+   "t": 148751315639081644600971284313911
+  },
+  "80": {
+   "a": 616481572311243757621140539,
+   "t": 425993902725552870237427186803242
+  },
+  "81": {
+   "a": 1504862376116764203125350996,
+   "t": 1220442849627155768642016018665937
+  },
+  "82": {
+   "a": 3674825238255470161926206174,
+   "t": 3497830604170469202903845457503189
+  },
+  "83": {
+   "a": 8977096482620740985962571237,
+   "t": 10028668624620644992182332607081494
+  },
+  "84": {
+   "a": 21937675422939371503932575113,
+   "t": 28763851562393387023260046860410189
+  },
+  "85": {
+   "a": 53628688936051659231138733464,
+   "t": 82528937606397463492066759942909577
+  },
+  "86": {
+   "a": 131145105777500003436779747092,
+   "t": 236873932549768979670225075165706000
+  },
+  "87": {
+   "a": 320812976436264568603919204673,
+   "t": 680105921158354015451394217097159564
+  },
+  "88": {
+   "a": 785042933073722080287525044457,
+   "t": 1953352862527071767266334857497900935
+  },
+  "89": {
+   "a": 1921645865977707975977370213337,
+   "t": 5612113171411162958611869451001568807
+  },
+  "90": {
+   "a": 4705314940233452252039078735174,
+   "t": 16129114526453014428399330969621997260
+  },
+  "91": {
+   "a": 11524881317791831024215931513526,
+   "t": 46369236460936604985435980533014104412
+  },
+  "92": {
+   "a": 28236689301597483207622038467798,
+   "t": 133346525334880183154734554212495821960
+  },
+  "93": {
+   "a": 69201874075441894608261783038816,
+   "t": 383586157123256981968757440598369542228
+  },
+  "94": {
+   "a": 169646932314901546831214257392768,
+   "t": 1103750283120809542081726218017034985435
+  },
+  "95": {
+   "a": 416002204200080413450370868118882,
+   "t": 3176893930023198882230778966195738823044
+  },
+  "96": {
+   "a": 1020385296264336313611532287837176,
+   "t": 9146521863939247744757005452823121037239
+  },
+  "97": {
+   "a": 2503509490200409100637088487903515,
+   "t": 26340746927568355448185930849816902815332
+  },
+  "98": {
+   "a": 6143960407165502962843341892060782,
+   "t": 75878125200573260074116449602262928034021
+  },
+  "99": {
+   "a": 15082015696201167933303696322188633,
+   "t": 218634714568656691720341715032648263880985
+  },
+  "100": {
+   "a": 37032237144309811687814379214527953,
+   "t": 630134658347465720563607281977639527019590
+  }
+ },
+ "stichprobe": [
+  {
+   "n": 20,
+   "baeume": 20000,
+   "mit_symmetrie": 17055
+  },
+  {
+   "n": 25,
+   "baeume": 20000,
+   "mit_symmetrie": 17883
+  },
+  {
+   "n": 40,
+   "baeume": 20000,
+   "mit_symmetrie": 19340
+  },
+  {
+   "n": 60,
+   "baeume": 20000,
+   "mit_symmetrie": 19862
+  },
+  {
+   "n": 100,
+   "baeume": 20000,
+   "mit_symmetrie": 19990
+  },
+  {
+   "n": 300,
+   "baeume": 5000,
+   "mit_symmetrie": 5000
+  }
+ ],
+ "falle": [
+  {
+   "n": 10,
+   "paare": 300,
+   "falsch_knoten0": 263,
+   "falsch_zentrum": 0
+  },
+  {
+   "n": 50,
+   "paare": 300,
+   "falsch_knoten0": 290,
+   "falsch_zentrum": 0
+  },
+  {
+   "n": 200,
+   "paare": 300,
+   "falsch_knoten0": 298,
+   "falsch_zentrum": 0
+  }
+ ],
+ "kosten": [
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1841,
+    "mittel": 46.025,
+    "median": 45.0,
+    "max": 53
+   },
+   "B1": {
+    "summe": 848,
+    "mittel": 21.2,
+    "median": 20.0,
+    "max": 35,
+    "grenze": 0,
+    "verhaeltnis": 0.46061922868006516
+   },
+   "B2": {
+    "summe": 1230,
+    "mittel": 30.75,
+    "median": 31.0,
+    "max": 34,
+    "grenze": 0,
+    "verhaeltnis": 0.66811515480717
+   },
+   "B3": {
+    "summe": 1927,
+    "mittel": 48.175,
+    "median": 47.0,
+    "max": 56,
+    "grenze": 0,
+    "verhaeltnis": 1.046713742531233
+   },
+   "scan_B1_mittel": 17.9,
+   "perm": {
+    "mittel": 13880.6,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4056,
+    "mittel": 101.4,
+    "median": 100.5,
+    "max": 114
+   },
+   "B1": {
+    "summe": 1917,
+    "mittel": 47.925,
+    "median": 45.5,
+    "max": 77,
+    "grenze": 0,
+    "verhaeltnis": 0.47263313609467456
+   },
+   "B2": {
+    "summe": 2649,
+    "mittel": 66.225,
+    "median": 65.0,
+    "max": 84,
+    "grenze": 0,
+    "verhaeltnis": 0.6531065088757396
+   },
+   "B3": {
+    "summe": 4066,
+    "mittel": 101.65,
+    "median": 97.0,
+    "max": 117,
+    "grenze": 0,
+    "verhaeltnis": 1.002465483234714
+   },
+   "scan_B1_mittel": 46.875
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 8460,
+    "mittel": 211.5,
+    "median": 211.5,
+    "max": 225
+   },
+   "B1": {
+    "summe": 4410,
+    "mittel": 110.25,
+    "median": 101.0,
+    "max": 223,
+    "grenze": 0,
+    "verhaeltnis": 0.5212765957446809
+   },
+   "B2": {
+    "summe": 5976,
+    "mittel": 149.4,
+    "median": 137.0,
+    "max": 292,
+    "grenze": 0,
+    "verhaeltnis": 0.7063829787234043
+   },
+   "B3": {
+    "summe": 8108,
+    "mittel": 202.7,
+    "median": 197.0,
+    "max": 231,
+    "grenze": 0,
+    "verhaeltnis": 0.9583924349881797
+   },
+   "scan_B1_mittel": 128.2
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 17323,
+    "mittel": 433.075,
+    "median": 431.0,
+    "max": 453
+   },
+   "B1": {
+    "summe": 8941,
+    "mittel": 223.525,
+    "median": 211.5,
+    "max": 460,
+    "grenze": 0,
+    "verhaeltnis": 0.5161346187150032
+   },
+   "B2": {
+    "summe": 15957,
+    "mittel": 398.925,
+    "median": 293.5,
+    "max": 2357,
+    "grenze": 0,
+    "verhaeltnis": 0.9211452981585175
+   },
+   "B3": {
+    "summe": 16298,
+    "mittel": 407.45,
+    "median": 396.0,
+    "max": 465,
+    "grenze": 0,
+    "verhaeltnis": 0.9408301102580384
+   },
+   "scan_B1_mittel": 249.8
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 34886,
+    "mittel": 872.15,
+    "median": 872.0,
+    "max": 899
+   },
+   "B1": {
+    "summe": 23030,
+    "mittel": 575.75,
+    "median": 498.5,
+    "max": 1887,
+    "grenze": 0,
+    "verhaeltnis": 0.6601502035200367
+   },
+   "B2": {
+    "summe": 33860,
+    "mittel": 846.5,
+    "median": 691.5,
+    "max": 2129,
+    "grenze": 0,
+    "verhaeltnis": 0.9705899214584647
+   },
+   "B3": {
+    "summe": 32772,
+    "mittel": 819.3,
+    "median": 794.5,
+    "max": 931,
+    "grenze": 0,
+    "verhaeltnis": 0.9394026256951212
+   },
+   "scan_B1_mittel": 793.95
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 69971,
+    "mittel": 1749.275,
+    "median": 1750.0,
+    "max": 1780
+   },
+   "B1": {
+    "summe": 59768,
+    "mittel": 1494.2,
+    "median": 1209.0,
+    "max": 5319,
+    "grenze": 0,
+    "verhaeltnis": 0.8541824470137629
+   },
+   "B2": {
+    "summe": 190676,
+    "mittel": 4766.9,
+    "median": 1791.5,
+    "max": 57409,
+    "grenze": 0,
+    "verhaeltnis": 2.7250718154664075
+   },
+   "B3": {
+    "summe": 65409,
+    "mittel": 1635.225,
+    "median": 1585.5,
+    "max": 1849,
+    "grenze": 0,
+    "verhaeltnis": 0.9348015606465536
+   },
+   "scan_B1_mittel": 2278.125
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 281818,
+    "mittel": 7045.45,
+    "median": 7049.5,
+    "max": 7113
+   },
+   "B1": {
+    "summe": 2333610,
+    "mittel": 58340.25,
+    "median": 23113.0,
+    "max": 201025,
+    "grenze": 4,
+    "verhaeltnis": 8.280556955198035
+   },
+   "B2": {
+    "summe": 4658147,
+    "mittel": 116453.675,
+    "median": 110045.5,
+    "max": 203071,
+    "grenze": 15,
+    "verhaeltnis": 16.52891937349637
+   },
+   "B3": {
+    "summe": 261575,
+    "mittel": 6539.375,
+    "median": 6356.5,
+    "max": 7384,
+    "grenze": 0,
+    "verhaeltnis": 0.9281699536580346
+   },
+   "scan_B1_mittel": 125079.2
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 27,
+   "verworfen": 13,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1273,
+    "mittel": 47.148148148148145,
+    "median": 46,
+    "max": 56
+   },
+   "B1": {
+    "summe": 720,
+    "mittel": 26.666666666666668,
+    "median": 27,
+    "max": 35,
+    "grenze": 0,
+    "verhaeltnis": 0.565593087195601
+   },
+   "B2": {
+    "summe": 623,
+    "mittel": 23.074074074074073,
+    "median": 23,
+    "max": 34,
+    "grenze": 0,
+    "verhaeltnis": 0.48939512961508247
+   },
+   "B3": {
+    "summe": 861,
+    "mittel": 31.88888888888889,
+    "median": 39,
+    "max": 51,
+    "grenze": 0,
+    "verhaeltnis": 0.6763550667714061
+   },
+   "scan_B1_mittel": 24.88888888888889,
+   "perm": {
+    "mittel": 40320.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4072,
+    "mittel": 101.8,
+    "median": 102.0,
+    "max": 114
+   },
+   "B1": {
+    "summe": 1997,
+    "mittel": 49.925,
+    "median": 48.5,
+    "max": 77,
+    "grenze": 0,
+    "verhaeltnis": 0.4904223968565815
+   },
+   "B2": {
+    "summe": 1926,
+    "mittel": 48.15,
+    "median": 45.5,
+    "max": 66,
+    "grenze": 0,
+    "verhaeltnis": 0.4729862475442043
+   },
+   "B3": {
+    "summe": 2619,
+    "mittel": 65.475,
+    "median": 62.0,
+    "max": 104,
+    "grenze": 0,
+    "verhaeltnis": 0.643172888015717
+   },
+   "scan_B1_mittel": 42.075
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 8523,
+    "mittel": 213.075,
+    "median": 212.0,
+    "max": 233
+   },
+   "B1": {
+    "summe": 3791,
+    "mittel": 94.775,
+    "median": 92.0,
+    "max": 134,
+    "grenze": 0,
+    "verhaeltnis": 0.44479643318080486
+   },
+   "B2": {
+    "summe": 3764,
+    "mittel": 94.1,
+    "median": 93.0,
+    "max": 98,
+    "grenze": 0,
+    "verhaeltnis": 0.44162853455356094
+   },
+   "B3": {
+    "summe": 5095,
+    "mittel": 127.375,
+    "median": 93.0,
+    "max": 192,
+    "grenze": 0,
+    "verhaeltnis": 0.5977942039188079
+   },
+   "scan_B1_mittel": 74.825
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 17213,
+    "mittel": 430.325,
+    "median": 430.0,
+    "max": 449
+   },
+   "B1": {
+    "summe": 7649,
+    "mittel": 191.225,
+    "median": 192.0,
+    "max": 239,
+    "grenze": 0,
+    "verhaeltnis": 0.4443734386800674
+   },
+   "B2": {
+    "summe": 7659,
+    "mittel": 191.475,
+    "median": 189.5,
+    "max": 215,
+    "grenze": 0,
+    "verhaeltnis": 0.44495439493406147
+   },
+   "B3": {
+    "summe": 11042,
+    "mittel": 276.05,
+    "median": 254.0,
+    "max": 382,
+    "grenze": 0,
+    "verhaeltnis": 0.6414918956602568
+   },
+   "scan_B1_mittel": 149.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 34886,
+    "mittel": 872.15,
+    "median": 871.5,
+    "max": 894
+   },
+   "B1": {
+    "summe": 14683,
+    "mittel": 367.075,
+    "median": 368.0,
+    "max": 436,
+    "grenze": 0,
+    "verhaeltnis": 0.4208851688356361
+   },
+   "B2": {
+    "summe": 15324,
+    "mittel": 383.1,
+    "median": 381.0,
+    "max": 396,
+    "grenze": 0,
+    "verhaeltnis": 0.4392593017256206
+   },
+   "B3": {
+    "summe": 21280,
+    "mittel": 532.0,
+    "median": 381.0,
+    "max": 769,
+    "grenze": 0,
+    "verhaeltnis": 0.6099868141948059
+   },
+   "scan_B1_mittel": 273.85
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 70039,
+    "mittel": 1750.975,
+    "median": 1750.0,
+    "max": 1796
+   },
+   "B1": {
+    "summe": 29438,
+    "mittel": 735.95,
+    "median": 745.5,
+    "max": 870,
+    "grenze": 0,
+    "verhaeltnis": 0.4203086851611245
+   },
+   "B2": {
+    "summe": 30679,
+    "mittel": 766.975,
+    "median": 766.5,
+    "max": 773,
+    "grenze": 0,
+    "verhaeltnis": 0.4380273847427862
+   },
+   "B3": {
+    "summe": 45489,
+    "mittel": 1137.225,
+    "median": 1279.0,
+    "max": 1537,
+    "grenze": 0,
+    "verhaeltnis": 0.6494810034409401
+   },
+   "scan_B1_mittel": 563.75
+  },
+  {
+   "reihe": 1,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 280938,
+    "mittel": 7023.45,
+    "median": 7027.5,
+    "max": 7084
+   },
+   "B1": {
+    "summe": 117202,
+    "mittel": 2930.05,
+    "median": 2915.5,
+    "max": 3256,
+    "grenze": 0,
+    "verhaeltnis": 0.41718101502822685
+   },
+   "B2": {
+    "summe": 122797,
+    "mittel": 3069.925,
+    "median": 3069.0,
+    "max": 3075,
+    "grenze": 0,
+    "verhaeltnis": 0.4370964412076686
+   },
+   "B3": {
+    "summe": 165790,
+    "mittel": 4144.75,
+    "median": 3069.0,
+    "max": 6142,
+    "grenze": 0,
+    "verhaeltnis": 0.5901302066648157
+   },
+   "scan_B1_mittel": 2189.625
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 10,
+   "n_ist": 8,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 400,
+    "mittel": 40.0,
+    "median": 40.0,
+    "max": 40
+   },
+   "B1": {
+    "summe": 252,
+    "mittel": 25.2,
+    "median": 21.0,
+    "max": 39,
+    "grenze": 0,
+    "verhaeltnis": 0.63
+   },
+   "B2": {
+    "summe": 305,
+    "mittel": 30.5,
+    "median": 30.5,
+    "max": 33,
+    "grenze": 0,
+    "verhaeltnis": 0.7625
+   },
+   "B3": {
+    "summe": 445,
+    "mittel": 44.5,
+    "median": 44.5,
+    "max": 45,
+    "grenze": 0,
+    "verhaeltnis": 1.1125
+   },
+   "scan_B1_mittel": 24.3,
+   "perm": {
+    "mittel": 17595.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 10,
+   "n_ist": 16,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 880,
+    "mittel": 88.0,
+    "median": 88.0,
+    "max": 88
+   },
+   "B1": {
+    "summe": 734,
+    "mittel": 73.4,
+    "median": 53.0,
+    "max": 162,
+    "grenze": 0,
+    "verhaeltnis": 0.8340909090909091
+   },
+   "B2": {
+    "summe": 691,
+    "mittel": 69.1,
+    "median": 73.0,
+    "max": 73,
+    "grenze": 0,
+    "verhaeltnis": 0.7852272727272728
+   },
+   "B3": {
+    "summe": 927,
+    "mittel": 92.7,
+    "median": 93.0,
+    "max": 93,
+    "grenze": 0,
+    "verhaeltnis": 1.053409090909091
+   },
+   "scan_B1_mittel": 95.2
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 10,
+   "n_ist": 32,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1840,
+    "mittel": 184.0,
+    "median": 184.0,
+    "max": 184
+   },
+   "B1": {
+    "summe": 3617,
+    "mittel": 361.7,
+    "median": 218.0,
+    "max": 751,
+    "grenze": 0,
+    "verhaeltnis": 1.9657608695652173
+   },
+   "B2": {
+    "summe": 1356,
+    "mittel": 135.6,
+    "median": 124.0,
+    "max": 153,
+    "grenze": 0,
+    "verhaeltnis": 0.7369565217391304
+   },
+   "B3": {
+    "summe": 1884,
+    "mittel": 188.4,
+    "median": 188.0,
+    "max": 189,
+    "grenze": 0,
+    "verhaeltnis": 1.0239130434782608
+   },
+   "scan_B1_mittel": 607.2
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 10,
+   "n_ist": 64,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 3760,
+    "mittel": 376.0,
+    "median": 376.0,
+    "max": 376
+   },
+   "B1": {
+    "summe": 6535,
+    "mittel": 653.5,
+    "median": 392.0,
+    "max": 2189,
+    "grenze": 0,
+    "verhaeltnis": 1.738031914893617
+   },
+   "B2": {
+    "summe": 2886,
+    "mittel": 288.6,
+    "median": 313.0,
+    "max": 313,
+    "grenze": 0,
+    "verhaeltnis": 0.7675531914893617
+   },
+   "B3": {
+    "summe": 3806,
+    "mittel": 380.6,
+    "median": 381.0,
+    "max": 381,
+    "grenze": 0,
+    "verhaeltnis": 1.0122340425531915
+   },
+   "scan_B1_mittel": 1103.3
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 10,
+   "n_ist": 128,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 7600,
+    "mittel": 760.0,
+    "median": 760.0,
+    "max": 760
+   },
+   "B1": {
+    "summe": 40236,
+    "mittel": 4023.6,
+    "median": 3908.0,
+    "max": 8215,
+    "grenze": 0,
+    "verhaeltnis": 5.29421052631579
+   },
+   "B2": {
+    "summe": 5705,
+    "mittel": 570.5,
+    "median": 570.5,
+    "max": 633,
+    "grenze": 0,
+    "verhaeltnis": 0.7506578947368421
+   },
+   "B3": {
+    "summe": 7645,
+    "mittel": 764.5,
+    "median": 764.5,
+    "max": 765,
+    "grenze": 0,
+    "verhaeltnis": 1.005921052631579
+   },
+   "scan_B1_mittel": 7601.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 10,
+   "n_ist": 256,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 15280,
+    "mittel": 1528.0,
+    "median": 1528.0,
+    "max": 1528
+   },
+   "B1": {
+    "summe": 113733,
+    "mittel": 11373.3,
+    "median": 7746.5,
+    "max": 36626,
+    "grenze": 0,
+    "verhaeltnis": 7.443259162303665
+   },
+   "B2": {
+    "summe": 11465,
+    "mittel": 1146.5,
+    "median": 1146.5,
+    "max": 1273,
+    "grenze": 0,
+    "verhaeltnis": 0.75032722513089
+   },
+   "B3": {
+    "summe": 15325,
+    "mittel": 1532.5,
+    "median": 1532.5,
+    "max": 1533,
+    "grenze": 0,
+    "verhaeltnis": 1.0029450261780104
+   },
+   "scan_B1_mittel": 21877.9
+  },
+  {
+   "reihe": 1,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 10,
+   "n_ist": 1024,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 61360,
+    "mittel": 6136.0,
+    "median": 6136.0,
+    "max": 6136
+   },
+   "B1": {
+    "summe": 1438232,
+    "mittel": 143823.2,
+    "median": 201025.0,
+    "max": 201025,
+    "grenze": 6,
+    "verhaeltnis": 23.439243807040416
+   },
+   "B2": {
+    "summe": 43983,
+    "mittel": 4398.3,
+    "median": 4092.0,
+    "max": 5113,
+    "grenze": 0,
+    "verhaeltnis": 0.7168024771838332
+   },
+   "B3": {
+    "summe": 61403,
+    "mittel": 6140.3,
+    "median": 6140.0,
+    "max": 6141,
+    "grenze": 0,
+    "verhaeltnis": 1.000700782268579
+   },
+   "scan_B1_mittel": 284778.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 10,
+   "n_ist": 8,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 560,
+    "mittel": 56.0,
+    "median": 56.0,
+    "max": 56
+   },
+   "B1": {
+    "summe": 170,
+    "mittel": 17.0,
+    "median": 16.0,
+    "max": 22,
+    "grenze": 0,
+    "verhaeltnis": 0.30357142857142855
+   },
+   "B2": {
+    "summe": 300,
+    "mittel": 30.0,
+    "median": 30.0,
+    "max": 30,
+    "grenze": 0,
+    "verhaeltnis": 0.5357142857142857
+   },
+   "B3": {
+    "summe": 460,
+    "mittel": 46.0,
+    "median": 46.0,
+    "max": 46,
+    "grenze": 0,
+    "verhaeltnis": 0.8214285714285714
+   },
+   "scan_B1_mittel": 28.7,
+   "perm": {
+    "mittel": 278.2,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 10,
+   "n_ist": 16,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1200,
+    "mittel": 120.0,
+    "median": 120.0,
+    "max": 120
+   },
+   "B1": {
+    "summe": 335,
+    "mittel": 33.5,
+    "median": 32.0,
+    "max": 45,
+    "grenze": 0,
+    "verhaeltnis": 0.2791666666666667
+   },
+   "B2": {
+    "summe": 620,
+    "mittel": 62.0,
+    "median": 62.0,
+    "max": 62,
+    "grenze": 0,
+    "verhaeltnis": 0.5166666666666667
+   },
+   "B3": {
+    "summe": 940,
+    "mittel": 94.0,
+    "median": 94.0,
+    "max": 94,
+    "grenze": 0,
+    "verhaeltnis": 0.7833333333333333
+   },
+   "scan_B1_mittel": 118.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 10,
+   "n_ist": 32,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2480,
+    "mittel": 248.0,
+    "median": 248.0,
+    "max": 248
+   },
+   "B1": {
+    "summe": 641,
+    "mittel": 64.1,
+    "median": 64.0,
+    "max": 65,
+    "grenze": 0,
+    "verhaeltnis": 0.2584677419354839
+   },
+   "B2": {
+    "summe": 1260,
+    "mittel": 126.0,
+    "median": 126.0,
+    "max": 126,
+    "grenze": 0,
+    "verhaeltnis": 0.5080645161290323
+   },
+   "B3": {
+    "summe": 1900,
+    "mittel": 190.0,
+    "median": 190.0,
+    "max": 190,
+    "grenze": 0,
+    "verhaeltnis": 0.7661290322580645
+   },
+   "scan_B1_mittel": 480.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 10,
+   "n_ist": 64,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 5040,
+    "mittel": 504.0,
+    "median": 504.0,
+    "max": 504
+   },
+   "B1": {
+    "summe": 1280,
+    "mittel": 128.0,
+    "median": 128.0,
+    "max": 128,
+    "grenze": 0,
+    "verhaeltnis": 0.25396825396825395
+   },
+   "B2": {
+    "summe": 2540,
+    "mittel": 254.0,
+    "median": 254.0,
+    "max": 254,
+    "grenze": 0,
+    "verhaeltnis": 0.503968253968254
+   },
+   "B3": {
+    "summe": 3820,
+    "mittel": 382.0,
+    "median": 382.0,
+    "max": 382,
+    "grenze": 0,
+    "verhaeltnis": 0.7579365079365079
+   },
+   "scan_B1_mittel": 1979.7
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 10,
+   "n_ist": 128,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 10160,
+    "mittel": 1016.0,
+    "median": 1016.0,
+    "max": 1016
+   },
+   "B1": {
+    "summe": 2560,
+    "mittel": 256.0,
+    "median": 256.0,
+    "max": 256,
+    "grenze": 0,
+    "verhaeltnis": 0.25196850393700787
+   },
+   "B2": {
+    "summe": 5100,
+    "mittel": 510.0,
+    "median": 510.0,
+    "max": 510,
+    "grenze": 0,
+    "verhaeltnis": 0.5019685039370079
+   },
+   "B3": {
+    "summe": 7660,
+    "mittel": 766.0,
+    "median": 766.0,
+    "max": 766,
+    "grenze": 0,
+    "verhaeltnis": 0.7539370078740157
+   },
+   "scan_B1_mittel": 8058.3
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 10,
+   "n_ist": 256,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 20400,
+    "mittel": 2040.0,
+    "median": 2040.0,
+    "max": 2040
+   },
+   "B1": {
+    "summe": 5120,
+    "mittel": 512.0,
+    "median": 512.0,
+    "max": 512,
+    "grenze": 0,
+    "verhaeltnis": 0.25098039215686274
+   },
+   "B2": {
+    "summe": 10220,
+    "mittel": 1022.0,
+    "median": 1022.0,
+    "max": 1022,
+    "grenze": 0,
+    "verhaeltnis": 0.5009803921568627
+   },
+   "B3": {
+    "summe": 15340,
+    "mittel": 1534.0,
+    "median": 1534.0,
+    "max": 1534,
+    "grenze": 0,
+    "verhaeltnis": 0.7519607843137255
+   },
+   "scan_B1_mittel": 32488.5
+  },
+  {
+   "reihe": 1,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 10,
+   "n_ist": 1024,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 81840,
+    "mittel": 8184.0,
+    "median": 8184.0,
+    "max": 8184
+   },
+   "B1": {
+    "summe": 20480,
+    "mittel": 2048.0,
+    "median": 2048.0,
+    "max": 2048,
+    "grenze": 0,
+    "verhaeltnis": 0.25024437927663734
+   },
+   "B2": {
+    "summe": 40940,
+    "mittel": 4094.0,
+    "median": 4094.0,
+    "max": 4094,
+    "grenze": 0,
+    "verhaeltnis": 0.5002443792766373
+   },
+   "B3": {
+    "summe": 61420,
+    "mittel": 6142.0,
+    "median": 6142.0,
+    "max": 6142,
+    "grenze": 0,
+    "verhaeltnis": 0.7504887585532747
+   },
+   "scan_B1_mittel": 523334.6
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2089,
+    "mittel": 52.225,
+    "median": 52.5,
+    "max": 58
+   },
+   "B1": {
+    "summe": 814,
+    "mittel": 20.35,
+    "median": 19.0,
+    "max": 27,
+    "grenze": 0,
+    "verhaeltnis": 0.3896601244614648
+   },
+   "B2": {
+    "summe": 1229,
+    "mittel": 30.725,
+    "median": 31.0,
+    "max": 34,
+    "grenze": 0,
+    "verhaeltnis": 0.588319770224988
+   },
+   "B3": {
+    "summe": 1885,
+    "mittel": 47.125,
+    "median": 47.0,
+    "max": 56,
+    "grenze": 0,
+    "verhaeltnis": 0.9023456199138343
+   },
+   "scan_B1_mittel": 18.75,
+   "perm": {
+    "mittel": 15771.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4719,
+    "mittel": 117.975,
+    "median": 118.0,
+    "max": 130
+   },
+   "B1": {
+    "summe": 1956,
+    "mittel": 48.9,
+    "median": 45.0,
+    "max": 131,
+    "grenze": 0,
+    "verhaeltnis": 0.41449459631277813
+   },
+   "B2": {
+    "summe": 3441,
+    "mittel": 86.025,
+    "median": 65.5,
+    "max": 838,
+    "grenze": 0,
+    "verhaeltnis": 0.7291799109980928
+   },
+   "B3": {
+    "summe": 3909,
+    "mittel": 97.725,
+    "median": 97.0,
+    "max": 101,
+    "grenze": 0,
+    "verhaeltnis": 0.828353464717101
+   },
+   "scan_B1_mittel": 57.8
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 9460,
+    "mittel": 236.5,
+    "median": 236.5,
+    "max": 252
+   },
+   "B1": {
+    "summe": 5949,
+    "mittel": 148.725,
+    "median": 88.0,
+    "max": 1607,
+    "grenze": 0,
+    "verhaeltnis": 0.6288583509513742
+   },
+   "B2": {
+    "summe": 7205,
+    "mittel": 180.125,
+    "median": 134.0,
+    "max": 1771,
+    "grenze": 0,
+    "verhaeltnis": 0.7616279069767442
+   },
+   "B3": {
+    "summe": 10103,
+    "mittel": 252.575,
+    "median": 199.0,
+    "max": 1867,
+    "grenze": 0,
+    "verhaeltnis": 1.0679704016913318
+   },
+   "scan_B1_mittel": 244.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 19691,
+    "mittel": 492.275,
+    "median": 491.0,
+    "max": 509
+   },
+   "B1": {
+    "summe": 9920,
+    "mittel": 248.0,
+    "median": 220.5,
+    "max": 860,
+    "grenze": 0,
+    "verhaeltnis": 0.5037834543700168
+   },
+   "B2": {
+    "summe": 11071,
+    "mittel": 276.775,
+    "median": 273.5,
+    "max": 402,
+    "grenze": 0,
+    "verhaeltnis": 0.5622365547712153
+   },
+   "B3": {
+    "summe": 16173,
+    "mittel": 404.325,
+    "median": 401.0,
+    "max": 466,
+    "grenze": 0,
+    "verhaeltnis": 0.8213396983393428
+   },
+   "scan_B1_mittel": 359.125
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 39555,
+    "mittel": 988.875,
+    "median": 990.0,
+    "max": 1008
+   },
+   "B1": {
+    "summe": 20279,
+    "mittel": 506.975,
+    "median": 423.0,
+    "max": 1604,
+    "grenze": 0,
+    "verhaeltnis": 0.5126785488560233
+   },
+   "B2": {
+    "summe": 22593,
+    "mittel": 564.825,
+    "median": 547.5,
+    "max": 1005,
+    "grenze": 0,
+    "verhaeltnis": 0.5711793704967767
+   },
+   "B3": {
+    "summe": 33659,
+    "mittel": 841.475,
+    "median": 806.0,
+    "max": 939,
+    "grenze": 0,
+    "verhaeltnis": 0.8509417267096449
+   },
+   "scan_B1_mittel": 745.5
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 79496,
+    "mittel": 1987.4,
+    "median": 1986.5,
+    "max": 2015
+   },
+   "B1": {
+    "summe": 35591,
+    "mittel": 889.775,
+    "median": 730.0,
+    "max": 1760,
+    "grenze": 0,
+    "verhaeltnis": 0.44770806078293246
+   },
+   "B2": {
+    "summe": 43952,
+    "mittel": 1098.8,
+    "median": 1096.0,
+    "max": 1202,
+    "grenze": 0,
+    "verhaeltnis": 0.5528831639327765
+   },
+   "B3": {
+    "summe": 66298,
+    "mittel": 1657.45,
+    "median": 1609.5,
+    "max": 1882,
+    "grenze": 0,
+    "verhaeltnis": 0.8339790681292141
+   },
+   "scan_B1_mittel": 1252.15
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 319443,
+    "mittel": 7986.075,
+    "median": 7987.0,
+    "max": 8025
+   },
+   "B1": {
+    "summe": 142937,
+    "mittel": 3573.425,
+    "median": 3133.5,
+    "max": 11253,
+    "grenze": 0,
+    "verhaeltnis": 0.4474569798054739
+   },
+   "B2": {
+    "summe": 181984,
+    "mittel": 4549.6,
+    "median": 4385.5,
+    "max": 10672,
+    "grenze": 0,
+    "verhaeltnis": 0.5696916194751489
+   },
+   "B3": {
+    "summe": 262453,
+    "mittel": 6561.325,
+    "median": 6433.5,
+    "max": 7481,
+    "grenze": 0,
+    "verhaeltnis": 0.8215957150414941
+   },
+   "scan_B1_mittel": 4998.6
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 17,
+   "verworfen": 23,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 866,
+    "mittel": 50.94117647058823,
+    "median": 50,
+    "max": 56
+   },
+   "B1": {
+    "summe": 136,
+    "mittel": 8.0,
+    "median": 8,
+    "max": 8,
+    "grenze": 0,
+    "verhaeltnis": 0.15704387990762125
+   },
+   "B2": {
+    "summe": 136,
+    "mittel": 8.0,
+    "median": 8,
+    "max": 8,
+    "grenze": 0,
+    "verhaeltnis": 0.15704387990762125
+   },
+   "B3": {
+    "summe": 136,
+    "mittel": 8.0,
+    "median": 8,
+    "max": 8,
+    "grenze": 0,
+    "verhaeltnis": 0.15704387990762125
+   },
+   "scan_B1_mittel": 0.0,
+   "perm": {
+    "mittel": 40320.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 34,
+   "verworfen": 6,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 3971,
+    "mittel": 116.79411764705883,
+    "median": 117.0,
+    "max": 122
+   },
+   "B1": {
+    "summe": 1781,
+    "mittel": 52.38235294117647,
+    "median": 16.0,
+    "max": 1000,
+    "grenze": 0,
+    "verhaeltnis": 0.44850163686728783
+   },
+   "B2": {
+    "summe": 789,
+    "mittel": 23.205882352941178,
+    "median": 16.0,
+    "max": 107,
+    "grenze": 0,
+    "verhaeltnis": 0.19869050616973055
+   },
+   "B3": {
+    "summe": 942,
+    "mittel": 27.705882352941178,
+    "median": 16.0,
+    "max": 94,
+    "grenze": 0,
+    "verhaeltnis": 0.23721984386804332
+   },
+   "scan_B1_mittel": 82.08823529411765
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 9571,
+    "mittel": 239.275,
+    "median": 239.0,
+    "max": 252
+   },
+   "B1": {
+    "summe": 20949,
+    "mittel": 523.725,
+    "median": 32.0,
+    "max": 15976,
+    "grenze": 0,
+    "verhaeltnis": 2.188799498485007
+   },
+   "B2": {
+    "summe": 5097,
+    "mittel": 127.425,
+    "median": 32.0,
+    "max": 3341,
+    "grenze": 0,
+    "verhaeltnis": 0.5325462334134364
+   },
+   "B3": {
+    "summe": 2415,
+    "mittel": 60.375,
+    "median": 32.0,
+    "max": 224,
+    "grenze": 0,
+    "verhaeltnis": 0.2523247309581026
+   },
+   "scan_B1_mittel": 1074.45
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 19706,
+    "mittel": 492.65,
+    "median": 492.0,
+    "max": 503
+   },
+   "B1": {
+    "summe": 3583,
+    "mittel": 89.575,
+    "median": 64.0,
+    "max": 1002,
+    "grenze": 0,
+    "verhaeltnis": 0.18182279508779053
+   },
+   "B2": {
+    "summe": 2814,
+    "mittel": 70.35,
+    "median": 64.0,
+    "max": 191,
+    "grenze": 0,
+    "verhaeltnis": 0.1427991474677763
+   },
+   "B3": {
+    "summe": 3070,
+    "mittel": 76.75,
+    "median": 64.0,
+    "max": 319,
+    "grenze": 0,
+    "verhaeltnis": 0.15579011468588247
+   },
+   "scan_B1_mittel": 63.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 39617,
+    "mittel": 990.425,
+    "median": 991.5,
+    "max": 1003
+   },
+   "B1": {
+    "summe": 7355,
+    "mittel": 183.875,
+    "median": 128.0,
+    "max": 1082,
+    "grenze": 0,
+    "verhaeltnis": 0.18565262387358963
+   },
+   "B2": {
+    "summe": 6280,
+    "mittel": 157.0,
+    "median": 128.0,
+    "max": 526,
+    "grenze": 0,
+    "verhaeltnis": 0.15851780801171214
+   },
+   "B3": {
+    "summe": 7682,
+    "mittel": 192.05,
+    "median": 128.0,
+    "max": 776,
+    "grenze": 0,
+    "verhaeltnis": 0.19390665623343514
+   },
+   "scan_B1_mittel": 81.675
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 79640,
+    "mittel": 1991.0,
+    "median": 1988.0,
+    "max": 2013
+   },
+   "B1": {
+    "summe": 13853,
+    "mittel": 346.325,
+    "median": 256.0,
+    "max": 1913,
+    "grenze": 0,
+    "verhaeltnis": 0.17394525364138624
+   },
+   "B2": {
+    "summe": 11772,
+    "mittel": 294.3,
+    "median": 256.0,
+    "max": 767,
+    "grenze": 0,
+    "verhaeltnis": 0.1478151682571572
+   },
+   "B3": {
+    "summe": 13564,
+    "mittel": 339.1,
+    "median": 256.0,
+    "max": 1534,
+    "grenze": 0,
+    "verhaeltnis": 0.17031642390758414
+   },
+   "scan_B1_mittel": 166.05
+  },
+  {
+   "reihe": 1,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 319235,
+    "mittel": 7980.875,
+    "median": 7982.0,
+    "max": 8026
+   },
+   "B1": {
+    "summe": 43646,
+    "mittel": 1091.15,
+    "median": 1024.0,
+    "max": 3710,
+    "grenze": 0,
+    "verhaeltnis": 0.13672059767882594
+   },
+   "B2": {
+    "summe": 43059,
+    "mittel": 1076.475,
+    "median": 1024.0,
+    "max": 3123,
+    "grenze": 0,
+    "verhaeltnis": 0.13488182686735478
+   },
+   "B3": {
+    "summe": 46125,
+    "mittel": 1153.125,
+    "median": 1024.0,
+    "max": 6189,
+    "grenze": 0,
+    "verhaeltnis": 0.14448603693204065
+   },
+   "scan_B1_mittel": 86.9
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 10,
+   "n_ist": 13,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 866,
+    "mittel": 86.6,
+    "median": 87.0,
+    "max": 89
+   },
+   "B1": {
+    "summe": 673,
+    "mittel": 67.3,
+    "median": 60.5,
+    "max": 109,
+    "grenze": 0,
+    "verhaeltnis": 0.7771362586605081
+   },
+   "B2": {
+    "summe": 1911,
+    "mittel": 191.1,
+    "median": 175.5,
+    "max": 401,
+    "grenze": 0,
+    "verhaeltnis": 2.2066974595842956
+   },
+   "B3": {
+    "summe": 792,
+    "mittel": 79.2,
+    "median": 79.0,
+    "max": 82,
+    "grenze": 0,
+    "verhaeltnis": 0.9145496535796767
+   },
+   "scan_B1_mittel": 127.9
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 10,
+   "n_ist": 27,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1758,
+    "mittel": 175.8,
+    "median": 175.5,
+    "max": 180
+   },
+   "B1": {
+    "summe": 11121,
+    "mittel": 1112.1,
+    "median": 473.0,
+    "max": 4782,
+    "grenze": 0,
+    "verhaeltnis": 6.325938566552901
+   },
+   "B2": {
+    "summe": 10396,
+    "mittel": 1039.6,
+    "median": 781.5,
+    "max": 3897,
+    "grenze": 0,
+    "verhaeltnis": 5.91353811149033
+   },
+   "B3": {
+    "summe": 1630,
+    "mittel": 163.0,
+    "median": 163.0,
+    "max": 164,
+    "grenze": 0,
+    "verhaeltnis": 0.9271899886234357
+   },
+   "scan_B1_mittel": 2638.5
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 10,
+   "n_ist": 59,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 3746,
+    "mittel": 374.6,
+    "median": 374.0,
+    "max": 380
+   },
+   "B1": {
+    "summe": 434014,
+    "mittel": 43401.4,
+    "median": 21294.0,
+    "max": 199000,
+    "grenze": 0,
+    "verhaeltnis": 115.86065136145221
+   },
+   "B2": {
+    "summe": 1196548,
+    "mittel": 119654.8,
+    "median": 164623.5,
+    "max": 200176,
+    "grenze": 5,
+    "verhaeltnis": 319.4201815269621
+   },
+   "B3": {
+    "summe": 3550,
+    "mittel": 355.0,
+    "median": 355.0,
+    "max": 357,
+    "grenze": 0,
+    "verhaeltnis": 0.9476775226908702
+   },
+   "scan_B1_mittel": 122696.4
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 10,
+   "n_ist": 124,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 7772,
+    "mittel": 777.2,
+    "median": 776.5,
+    "max": 788
+   },
+   "B1": {
+    "summe": 1221538,
+    "mittel": 122153.8,
+    "median": 200125.0,
+    "max": 200125,
+    "grenze": 6,
+    "verhaeltnis": 157.17164179104478
+   },
+   "B2": {
+    "summe": 1467978,
+    "mittel": 146797.8,
+    "median": 200371.0,
+    "max": 200371,
+    "grenze": 6,
+    "verhaeltnis": 188.88033968090582
+   },
+   "B3": {
+    "summe": 7455,
+    "mittel": 745.5,
+    "median": 746.0,
+    "max": 748,
+    "grenze": 0,
+    "verhaeltnis": 0.9592125579001544
+   },
+   "scan_B1_mittel": 261345.1
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 10,
+   "n_ist": 243,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 15143,
+    "mittel": 1514.3,
+    "median": 1516.5,
+    "max": 1523
+   },
+   "B1": {
+    "summe": 2002440,
+    "mittel": 200244.0,
+    "median": 200244.0,
+    "max": 200244,
+    "grenze": 10,
+    "verhaeltnis": 132.23535627022386
+   },
+   "B2": {
+    "summe": 2007280,
+    "mittel": 200728.0,
+    "median": 200728.0,
+    "max": 200728,
+    "grenze": 10,
+    "verhaeltnis": 132.5549758964538
+   },
+   "B3": {
+    "summe": 14658,
+    "mittel": 1465.8,
+    "median": 1464.0,
+    "max": 1478,
+    "grenze": 0,
+    "verhaeltnis": 0.9679720002641484
+   },
+   "scan_B1_mittel": 421807.8
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 10,
+   "n_ist": 995,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 60881,
+    "mittel": 6088.1,
+    "median": 6086.5,
+    "max": 6139
+   },
+   "B1": {
+    "summe": 1814830,
+    "mittel": 181483.0,
+    "median": 200996.0,
+    "max": 200996,
+    "grenze": 9,
+    "verhaeltnis": 29.809464364908592
+   },
+   "B2": {
+    "summe": 1834676,
+    "mittel": 183467.6,
+    "median": 202984.0,
+    "max": 202984,
+    "grenze": 9,
+    "verhaeltnis": 30.135444555772736
+   },
+   "B3": {
+    "summe": 59814,
+    "mittel": 5981.4,
+    "median": 5980.5,
+    "max": 5991,
+    "grenze": 0,
+    "verhaeltnis": 0.9824740066687472
+   },
+   "scan_B1_mittel": 370615.6
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 16,
+   "paare_angefragt": 6,
+   "n_ist": 13,
+   "paare": 6,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 522,
+    "mittel": 87.0,
+    "median": 86.5,
+    "max": 92
+   },
+   "B1": {
+    "summe": 700,
+    "mittel": 116.66666666666667,
+    "median": 131.0,
+    "max": 155,
+    "grenze": 0,
+    "verhaeltnis": 1.3409961685823755
+   },
+   "B2": {
+    "summe": 1002,
+    "mittel": 167.0,
+    "median": 167.0,
+    "max": 167,
+    "grenze": 0,
+    "verhaeltnis": 1.9195402298850575
+   },
+   "B3": {
+    "summe": 544,
+    "mittel": 90.66666666666667,
+    "median": 92.0,
+    "max": 111,
+    "grenze": 0,
+    "verhaeltnis": 1.0421455938697317
+   },
+   "scan_B1_mittel": 231.33333333333334
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 32,
+   "paare_angefragt": 6,
+   "n_ist": 27,
+   "paare": 6,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1052,
+    "mittel": 175.33333333333334,
+    "median": 176.0,
+    "max": 179
+   },
+   "B1": {
+    "summe": 20337,
+    "mittel": 3389.5,
+    "median": 3319.0,
+    "max": 4358,
+    "grenze": 0,
+    "verhaeltnis": 19.331749049429657
+   },
+   "B2": {
+    "summe": 53256,
+    "mittel": 8876.0,
+    "median": 8876.0,
+    "max": 8876,
+    "grenze": 0,
+    "verhaeltnis": 50.62357414448669
+   },
+   "B3": {
+    "summe": 1246,
+    "mittel": 207.66666666666666,
+    "median": 209.0,
+    "max": 239,
+    "grenze": 0,
+    "verhaeltnis": 1.1844106463878328
+   },
+   "scan_B1_mittel": 8134.333333333333
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 64,
+   "paare_angefragt": 6,
+   "n_ist": 59,
+   "paare": 6,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2272,
+    "mittel": 378.6666666666667,
+    "median": 378.0,
+    "max": 382
+   },
+   "B1": {
+    "summe": 1200360,
+    "mittel": 200060.0,
+    "median": 200060.0,
+    "max": 200060,
+    "grenze": 6,
+    "verhaeltnis": 528.3274647887324
+   },
+   "B2": {
+    "summe": 1201056,
+    "mittel": 200176.0,
+    "median": 200176.0,
+    "max": 200176,
+    "grenze": 6,
+    "verhaeltnis": 528.6338028169014
+   },
+   "B3": {
+    "summe": 7997,
+    "mittel": 1332.8333333333333,
+    "median": 1586.5,
+    "max": 1590,
+    "grenze": 0,
+    "verhaeltnis": 3.519806338028169
+   },
+   "scan_B1_mittel": 458367.6666666667
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 128,
+   "paare_angefragt": 3,
+   "n_ist": 124,
+   "paare": 3,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2351,
+    "mittel": 783.6666666666666,
+    "median": 780,
+    "max": 791
+   },
+   "B1": {
+    "summe": 600375,
+    "mittel": 200125.0,
+    "median": 200125,
+    "max": 200125,
+    "grenze": 3,
+    "verhaeltnis": 255.3700552956189
+   },
+   "B2": {
+    "summe": 601113,
+    "mittel": 200371.0,
+    "median": 200371,
+    "max": 200371,
+    "grenze": 3,
+    "verhaeltnis": 255.68396427052318
+   },
+   "B3": {
+    "summe": 601857,
+    "mittel": 200619.0,
+    "median": 200619,
+    "max": 200619,
+    "grenze": 3,
+    "verhaeltnis": 256.0004253509145
+   },
+   "scan_B1_mittel": 430585.0
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 256,
+   "paare_angefragt": 3,
+   "n_ist": 243,
+   "paare": 3,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4567,
+    "mittel": 1522.3333333333333,
+    "median": 1523,
+    "max": 1527
+   },
+   "B1": {
+    "summe": 600732,
+    "mittel": 200244.0,
+    "median": 200244,
+    "max": 200244,
+    "grenze": 3,
+    "verhaeltnis": 131.5375520035034
+   },
+   "B2": {
+    "summe": 602184,
+    "mittel": 200728.0,
+    "median": 200728,
+    "max": 200728,
+    "grenze": 3,
+    "verhaeltnis": 131.85548500109482
+   },
+   "B3": {
+    "summe": 603642,
+    "mittel": 201214.0,
+    "median": 201214,
+    "max": 201214,
+    "grenze": 3,
+    "verhaeltnis": 132.17473177140354
+   },
+   "scan_B1_mittel": 423024.6666666667
+  },
+  {
+   "reihe": 1,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 1024,
+   "paare_angefragt": 3,
+   "n_ist": 995,
+   "paare": 3,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 18382,
+    "mittel": 6127.333333333333,
+    "median": 6122,
+    "max": 6149
+   },
+   "B1": {
+    "summe": 602988,
+    "mittel": 200996.0,
+    "median": 200996,
+    "max": 200996,
+    "grenze": 3,
+    "verhaeltnis": 32.8031770209988
+   },
+   "B2": {
+    "summe": 608952,
+    "mittel": 202984.0,
+    "median": 202984,
+    "max": 202984,
+    "grenze": 3,
+    "verhaeltnis": 33.127624850397126
+   },
+   "B3": {
+    "summe": 614922,
+    "mittel": 204974.0,
+    "median": 204974,
+    "max": 204974,
+    "grenze": 3,
+    "verhaeltnis": 33.45239908606245
+   },
+   "scan_B1_mittel": 410979.6666666667
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1858,
+    "mittel": 46.45,
+    "median": 44.5,
+    "max": 60
+   },
+   "B1": {
+    "summe": 873,
+    "mittel": 21.825,
+    "median": 21.0,
+    "max": 35,
+    "grenze": 0,
+    "verhaeltnis": 0.4698600645855759
+   },
+   "B2": {
+    "summe": 1233,
+    "mittel": 30.825,
+    "median": 30.0,
+    "max": 40,
+    "grenze": 0,
+    "verhaeltnis": 0.6636167922497309
+   },
+   "B3": {
+    "summe": 1902,
+    "mittel": 47.55,
+    "median": 46.0,
+    "max": 56,
+    "grenze": 0,
+    "verhaeltnis": 1.0236813778256189
+   },
+   "scan_B1_mittel": 19.6,
+   "perm": {
+    "mittel": 10673.4,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4054,
+    "mittel": 101.35,
+    "median": 100.0,
+    "max": 122
+   },
+   "B1": {
+    "summe": 1988,
+    "mittel": 49.7,
+    "median": 48.0,
+    "max": 68,
+    "grenze": 0,
+    "verhaeltnis": 0.49037987173162306
+   },
+   "B2": {
+    "summe": 2679,
+    "mittel": 66.975,
+    "median": 65.0,
+    "max": 92,
+    "grenze": 0,
+    "verhaeltnis": 0.660828811050814
+   },
+   "B3": {
+    "summe": 3989,
+    "mittel": 99.725,
+    "median": 97.0,
+    "max": 115,
+    "grenze": 0,
+    "verhaeltnis": 0.9839664528860385
+   },
+   "scan_B1_mittel": 49.45
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 8475,
+    "mittel": 211.875,
+    "median": 212.0,
+    "max": 221
+   },
+   "B1": {
+    "summe": 4302,
+    "mittel": 107.55,
+    "median": 105.5,
+    "max": 178,
+    "grenze": 0,
+    "verhaeltnis": 0.5076106194690265
+   },
+   "B2": {
+    "summe": 5969,
+    "mittel": 149.225,
+    "median": 143.0,
+    "max": 243,
+    "grenze": 0,
+    "verhaeltnis": 0.704306784660767
+   },
+   "B3": {
+    "summe": 8160,
+    "mittel": 204.0,
+    "median": 197.0,
+    "max": 231,
+    "grenze": 0,
+    "verhaeltnis": 0.9628318584070796
+   },
+   "scan_B1_mittel": 116.375
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 17160,
+    "mittel": 429.0,
+    "median": 429.0,
+    "max": 441
+   },
+   "B1": {
+    "summe": 9794,
+    "mittel": 244.85,
+    "median": 238.0,
+    "max": 511,
+    "grenze": 0,
+    "verhaeltnis": 0.5707459207459208
+   },
+   "B2": {
+    "summe": 13000,
+    "mittel": 325.0,
+    "median": 315.0,
+    "max": 558,
+    "grenze": 0,
+    "verhaeltnis": 0.7575757575757576
+   },
+   "B3": {
+    "summe": 16642,
+    "mittel": 416.05,
+    "median": 396.0,
+    "max": 462,
+    "grenze": 0,
+    "verhaeltnis": 0.9698135198135198
+   },
+   "scan_B1_mittel": 293.2
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 34899,
+    "mittel": 872.475,
+    "median": 872.5,
+    "max": 896
+   },
+   "B1": {
+    "summe": 20816,
+    "mittel": 520.4,
+    "median": 490.0,
+    "max": 1033,
+    "grenze": 0,
+    "verhaeltnis": 0.5964640820653887
+   },
+   "B2": {
+    "summe": 33203,
+    "mittel": 830.075,
+    "median": 706.5,
+    "max": 2103,
+    "grenze": 0,
+    "verhaeltnis": 0.9514026189862174
+   },
+   "B3": {
+    "summe": 32946,
+    "mittel": 823.65,
+    "median": 793.0,
+    "max": 927,
+    "grenze": 0,
+    "verhaeltnis": 0.9440385111321241
+   },
+   "scan_B1_mittel": 669.475
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 70009,
+    "mittel": 1750.225,
+    "median": 1749.5,
+    "max": 1805
+   },
+   "B1": {
+    "summe": 106362,
+    "mittel": 2659.05,
+    "median": 1373.5,
+    "max": 21957,
+    "grenze": 0,
+    "verhaeltnis": 1.5192618091959604
+   },
+   "B2": {
+    "summe": 196995,
+    "mittel": 4924.875,
+    "median": 2231.0,
+    "max": 59219,
+    "grenze": 0,
+    "verhaeltnis": 2.81385250467797
+   },
+   "B3": {
+    "summe": 65710,
+    "mittel": 1642.75,
+    "median": 1585.5,
+    "max": 1853,
+    "grenze": 0,
+    "verhaeltnis": 0.938593609393078
+   },
+   "scan_B1_mittel": 4858.525
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 281846,
+    "mittel": 7046.15,
+    "median": 7049.0,
+    "max": 7114
+   },
+   "B1": {
+    "summe": 2242535,
+    "mittel": 56063.375,
+    "median": 24389.5,
+    "max": 201025,
+    "grenze": 3,
+    "verhaeltnis": 7.956596864954621
+   },
+   "B2": {
+    "summe": 4447309,
+    "mittel": 111182.725,
+    "median": 86902.5,
+    "max": 203071,
+    "grenze": 12,
+    "verhaeltnis": 15.77921630961589
+   },
+   "B3": {
+    "summe": 259418,
+    "mittel": 6485.45,
+    "median": 6357.5,
+    "max": 7410,
+    "grenze": 0,
+    "verhaeltnis": 0.9204246290527451
+   },
+   "scan_B1_mittel": 119552.525
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 31,
+   "verworfen": 9,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1452,
+    "mittel": 46.83870967741935,
+    "median": 47,
+    "max": 55
+   },
+   "B1": {
+    "summe": 801,
+    "mittel": 25.838709677419356,
+    "median": 25,
+    "max": 35,
+    "grenze": 0,
+    "verhaeltnis": 0.5516528925619835
+   },
+   "B2": {
+    "summe": 733,
+    "mittel": 23.64516129032258,
+    "median": 23,
+    "max": 40,
+    "grenze": 0,
+    "verhaeltnis": 0.5048209366391184
+   },
+   "B3": {
+    "summe": 1024,
+    "mittel": 33.03225806451613,
+    "median": 39,
+    "max": 58,
+    "grenze": 0,
+    "verhaeltnis": 0.7052341597796143
+   },
+   "scan_B1_mittel": 23.129032258064516,
+   "perm": {
+    "mittel": 40320.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 39,
+   "verworfen": 1,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4005,
+    "mittel": 102.6923076923077,
+    "median": 103,
+    "max": 114
+   },
+   "B1": {
+    "summe": 2095,
+    "mittel": 53.717948717948715,
+    "median": 50,
+    "max": 106,
+    "grenze": 0,
+    "verhaeltnis": 0.5230961298377028
+   },
+   "B2": {
+    "summe": 1955,
+    "mittel": 50.12820512820513,
+    "median": 47,
+    "max": 78,
+    "grenze": 0,
+    "verhaeltnis": 0.48813982521847693
+   },
+   "B3": {
+    "summe": 2777,
+    "mittel": 71.2051282051282,
+    "median": 79,
+    "max": 104,
+    "grenze": 0,
+    "verhaeltnis": 0.6933832709113608
+   },
+   "scan_B1_mittel": 49.17948717948718
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 8456,
+    "mittel": 211.4,
+    "median": 211.5,
+    "max": 220
+   },
+   "B1": {
+    "summe": 3947,
+    "mittel": 98.675,
+    "median": 97.0,
+    "max": 135,
+    "grenze": 0,
+    "verhaeltnis": 0.46676915799432356
+   },
+   "B2": {
+    "summe": 3823,
+    "mittel": 95.575,
+    "median": 93.0,
+    "max": 120,
+    "grenze": 0,
+    "verhaeltnis": 0.4521050141911069
+   },
+   "B3": {
+    "summe": 5047,
+    "mittel": 126.175,
+    "median": 93.0,
+    "max": 198,
+    "grenze": 0,
+    "verhaeltnis": 0.5968543046357616
+   },
+   "scan_B1_mittel": 80.45
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 17276,
+    "mittel": 431.9,
+    "median": 433.0,
+    "max": 448
+   },
+   "B1": {
+    "summe": 7510,
+    "mittel": 187.75,
+    "median": 181.0,
+    "max": 227,
+    "grenze": 0,
+    "verhaeltnis": 0.43470710812688124
+   },
+   "B2": {
+    "summe": 7666,
+    "mittel": 191.65,
+    "median": 190.0,
+    "max": 208,
+    "grenze": 0,
+    "verhaeltnis": 0.443736976151887
+   },
+   "B3": {
+    "summe": 11187,
+    "mittel": 279.675,
+    "median": 319.0,
+    "max": 386,
+    "grenze": 0,
+    "verhaeltnis": 0.647545728177819
+   },
+   "scan_B1_mittel": 145.275
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 34909,
+    "mittel": 872.725,
+    "median": 869.0,
+    "max": 896
+   },
+   "B1": {
+    "summe": 14733,
+    "mittel": 368.325,
+    "median": 370.0,
+    "max": 446,
+    "grenze": 0,
+    "verhaeltnis": 0.42204016156292073
+   },
+   "B2": {
+    "summe": 15289,
+    "mittel": 382.225,
+    "median": 381.0,
+    "max": 388,
+    "grenze": 0,
+    "verhaeltnis": 0.4379672863731416
+   },
+   "B3": {
+    "summe": 20900,
+    "mittel": 522.5,
+    "median": 381.0,
+    "max": 766,
+    "grenze": 0,
+    "verhaeltnis": 0.5986994757798848
+   },
+   "scan_B1_mittel": 276.1
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 69938,
+    "mittel": 1748.45,
+    "median": 1749.5,
+    "max": 1786
+   },
+   "B1": {
+    "summe": 29328,
+    "mittel": 733.2,
+    "median": 740.0,
+    "max": 902,
+    "grenze": 0,
+    "verhaeltnis": 0.4193428465212045
+   },
+   "B2": {
+    "summe": 30663,
+    "mittel": 766.575,
+    "median": 765.0,
+    "max": 782,
+    "grenze": 0,
+    "verhaeltnis": 0.43843118190397207
+   },
+   "B3": {
+    "summe": 42661,
+    "mittel": 1066.525,
+    "median": 765.0,
+    "max": 1534,
+    "grenze": 0,
+    "verhaeltnis": 0.6099831279132947
+   },
+   "scan_B1_mittel": 546.7
+  },
+  {
+   "reihe": 2,
+   "familie": "Zufall",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 281319,
+    "mittel": 7032.975,
+    "median": 7034.0,
+    "max": 7084
+   },
+   "B1": {
+    "summe": 116409,
+    "mittel": 2910.225,
+    "median": 2865.5,
+    "max": 3285,
+    "grenze": 0,
+    "verhaeltnis": 0.4137971484329178
+   },
+   "B2": {
+    "summe": 122830,
+    "mittel": 3070.75,
+    "median": 3069.5,
+    "max": 3078,
+    "grenze": 0,
+    "verhaeltnis": 0.43662177101440003
+   },
+   "B3": {
+    "summe": 171944,
+    "mittel": 4298.6,
+    "median": 4094.0,
+    "max": 6142,
+    "grenze": 0,
+    "verhaeltnis": 0.6112064951176422
+   },
+   "scan_B1_mittel": 2181.75
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 10,
+   "n_ist": 8,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 400,
+    "mittel": 40.0,
+    "median": 40.0,
+    "max": 40
+   },
+   "B1": {
+    "summe": 237,
+    "mittel": 23.7,
+    "median": 21.5,
+    "max": 37,
+    "grenze": 0,
+    "verhaeltnis": 0.5925
+   },
+   "B2": {
+    "summe": 305,
+    "mittel": 30.5,
+    "median": 30.5,
+    "max": 33,
+    "grenze": 0,
+    "verhaeltnis": 0.7625
+   },
+   "B3": {
+    "summe": 445,
+    "mittel": 44.5,
+    "median": 44.5,
+    "max": 45,
+    "grenze": 0,
+    "verhaeltnis": 1.1125
+   },
+   "scan_B1_mittel": 22.2,
+   "perm": {
+    "mittel": 14676.6,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 10,
+   "n_ist": 16,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 880,
+    "mittel": 88.0,
+    "median": 88.0,
+    "max": 88
+   },
+   "B1": {
+    "summe": 1040,
+    "mittel": 104.0,
+    "median": 97.5,
+    "max": 159,
+    "grenze": 0,
+    "verhaeltnis": 1.1818181818181819
+   },
+   "B2": {
+    "summe": 639,
+    "mittel": 63.9,
+    "median": 60.0,
+    "max": 73,
+    "grenze": 0,
+    "verhaeltnis": 0.7261363636363637
+   },
+   "B3": {
+    "summe": 923,
+    "mittel": 92.3,
+    "median": 92.0,
+    "max": 93,
+    "grenze": 0,
+    "verhaeltnis": 1.0488636363636363
+   },
+   "scan_B1_mittel": 147.8
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 10,
+   "n_ist": 32,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1840,
+    "mittel": 184.0,
+    "median": 184.0,
+    "max": 184
+   },
+   "B1": {
+    "summe": 1978,
+    "mittel": 197.8,
+    "median": 241.0,
+    "max": 329,
+    "grenze": 0,
+    "verhaeltnis": 1.075
+   },
+   "B2": {
+    "summe": 1298,
+    "mittel": 129.8,
+    "median": 124.0,
+    "max": 153,
+    "grenze": 0,
+    "verhaeltnis": 0.7054347826086956
+   },
+   "B3": {
+    "summe": 1882,
+    "mittel": 188.2,
+    "median": 188.0,
+    "max": 189,
+    "grenze": 0,
+    "verhaeltnis": 1.0228260869565218
+   },
+   "scan_B1_mittel": 287.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 10,
+   "n_ist": 64,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 3760,
+    "mittel": 376.0,
+    "median": 376.0,
+    "max": 376
+   },
+   "B1": {
+    "summe": 8840,
+    "mittel": 884.0,
+    "median": 740.0,
+    "max": 1951,
+    "grenze": 0,
+    "verhaeltnis": 2.351063829787234
+   },
+   "B2": {
+    "summe": 2703,
+    "mittel": 270.3,
+    "median": 252.0,
+    "max": 313,
+    "grenze": 0,
+    "verhaeltnis": 0.7188829787234042
+   },
+   "B3": {
+    "summe": 3803,
+    "mittel": 380.3,
+    "median": 380.0,
+    "max": 381,
+    "grenze": 0,
+    "verhaeltnis": 1.0114361702127659
+   },
+   "scan_B1_mittel": 1547.3
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 10,
+   "n_ist": 128,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 7600,
+    "mittel": 760.0,
+    "median": 760.0,
+    "max": 760
+   },
+   "B1": {
+    "summe": 30968,
+    "mittel": 3096.8,
+    "median": 1773.0,
+    "max": 10206,
+    "grenze": 0,
+    "verhaeltnis": 4.074736842105263
+   },
+   "B2": {
+    "summe": 5455,
+    "mittel": 545.5,
+    "median": 508.0,
+    "max": 633,
+    "grenze": 0,
+    "verhaeltnis": 0.7177631578947369
+   },
+   "B3": {
+    "summe": 7643,
+    "mittel": 764.3,
+    "median": 764.0,
+    "max": 765,
+    "grenze": 0,
+    "verhaeltnis": 1.0056578947368422
+   },
+   "scan_B1_mittel": 5758.7
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 10,
+   "n_ist": 256,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 15280,
+    "mittel": 1528.0,
+    "median": 1528.0,
+    "max": 1528
+   },
+   "B1": {
+    "summe": 109930,
+    "mittel": 10993.0,
+    "median": 5044.5,
+    "max": 37539,
+    "grenze": 0,
+    "verhaeltnis": 7.194371727748691
+   },
+   "B2": {
+    "summe": 11212,
+    "mittel": 1121.2,
+    "median": 1020.0,
+    "max": 1273,
+    "grenze": 0,
+    "verhaeltnis": 0.7337696335078534
+   },
+   "B3": {
+    "summe": 15324,
+    "mittel": 1532.4,
+    "median": 1532.0,
+    "max": 1533,
+    "grenze": 0,
+    "verhaeltnis": 1.0028795811518325
+   },
+   "scan_B1_mittel": 21095.8
+  },
+  {
+   "reihe": 2,
+   "familie": "Pfad",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 10,
+   "n_ist": 1024,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 61360,
+    "mittel": 6136.0,
+    "median": 6136.0,
+    "max": 6136
+   },
+   "B1": {
+    "summe": 1557265,
+    "mittel": 155726.5,
+    "median": 165176.0,
+    "max": 201025,
+    "grenze": 4,
+    "verhaeltnis": 25.379155801825295
+   },
+   "B2": {
+    "summe": 42962,
+    "mittel": 4296.2,
+    "median": 4092.0,
+    "max": 5113,
+    "grenze": 0,
+    "verhaeltnis": 0.7001629726205998
+   },
+   "B3": {
+    "summe": 61402,
+    "mittel": 6140.2,
+    "median": 6140.0,
+    "max": 6141,
+    "grenze": 0,
+    "verhaeltnis": 1.0006844850065189
+   },
+   "scan_B1_mittel": 308328.7
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 10,
+   "n_ist": 8,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 560,
+    "mittel": 56.0,
+    "median": 56.0,
+    "max": 56
+   },
+   "B1": {
+    "summe": 161,
+    "mittel": 16.1,
+    "median": 16.0,
+    "max": 17,
+    "grenze": 0,
+    "verhaeltnis": 0.2875
+   },
+   "B2": {
+    "summe": 300,
+    "mittel": 30.0,
+    "median": 30.0,
+    "max": 30,
+    "grenze": 0,
+    "verhaeltnis": 0.5357142857142857
+   },
+   "B3": {
+    "summe": 460,
+    "mittel": 46.0,
+    "median": 46.0,
+    "max": 46,
+    "grenze": 0,
+    "verhaeltnis": 0.8214285714285714
+   },
+   "scan_B1_mittel": 25.3,
+   "perm": {
+    "mittel": 2797.6,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 10,
+   "n_ist": 16,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1200,
+    "mittel": 120.0,
+    "median": 120.0,
+    "max": 120
+   },
+   "B1": {
+    "summe": 320,
+    "mittel": 32.0,
+    "median": 32.0,
+    "max": 32,
+    "grenze": 0,
+    "verhaeltnis": 0.26666666666666666
+   },
+   "B2": {
+    "summe": 620,
+    "mittel": 62.0,
+    "median": 62.0,
+    "max": 62,
+    "grenze": 0,
+    "verhaeltnis": 0.5166666666666667
+   },
+   "B3": {
+    "summe": 940,
+    "mittel": 94.0,
+    "median": 94.0,
+    "max": 94,
+    "grenze": 0,
+    "verhaeltnis": 0.7833333333333333
+   },
+   "scan_B1_mittel": 115.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 10,
+   "n_ist": 32,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2480,
+    "mittel": 248.0,
+    "median": 248.0,
+    "max": 248
+   },
+   "B1": {
+    "summe": 640,
+    "mittel": 64.0,
+    "median": 64.0,
+    "max": 64,
+    "grenze": 0,
+    "verhaeltnis": 0.25806451612903225
+   },
+   "B2": {
+    "summe": 1260,
+    "mittel": 126.0,
+    "median": 126.0,
+    "max": 126,
+    "grenze": 0,
+    "verhaeltnis": 0.5080645161290323
+   },
+   "B3": {
+    "summe": 1900,
+    "mittel": 190.0,
+    "median": 190.0,
+    "max": 190,
+    "grenze": 0,
+    "verhaeltnis": 0.7661290322580645
+   },
+   "scan_B1_mittel": 479.1
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 10,
+   "n_ist": 64,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 5040,
+    "mittel": 504.0,
+    "median": 504.0,
+    "max": 504
+   },
+   "B1": {
+    "summe": 1280,
+    "mittel": 128.0,
+    "median": 128.0,
+    "max": 128,
+    "grenze": 0,
+    "verhaeltnis": 0.25396825396825395
+   },
+   "B2": {
+    "summe": 2540,
+    "mittel": 254.0,
+    "median": 254.0,
+    "max": 254,
+    "grenze": 0,
+    "verhaeltnis": 0.503968253968254
+   },
+   "B3": {
+    "summe": 3820,
+    "mittel": 382.0,
+    "median": 382.0,
+    "max": 382,
+    "grenze": 0,
+    "verhaeltnis": 0.7579365079365079
+   },
+   "scan_B1_mittel": 1994.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 10,
+   "n_ist": 128,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 10160,
+    "mittel": 1016.0,
+    "median": 1016.0,
+    "max": 1016
+   },
+   "B1": {
+    "summe": 2560,
+    "mittel": 256.0,
+    "median": 256.0,
+    "max": 256,
+    "grenze": 0,
+    "verhaeltnis": 0.25196850393700787
+   },
+   "B2": {
+    "summe": 5100,
+    "mittel": 510.0,
+    "median": 510.0,
+    "max": 510,
+    "grenze": 0,
+    "verhaeltnis": 0.5019685039370079
+   },
+   "B3": {
+    "summe": 7660,
+    "mittel": 766.0,
+    "median": 766.0,
+    "max": 766,
+    "grenze": 0,
+    "verhaeltnis": 0.7539370078740157
+   },
+   "scan_B1_mittel": 8060.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 10,
+   "n_ist": 256,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 20400,
+    "mittel": 2040.0,
+    "median": 2040.0,
+    "max": 2040
+   },
+   "B1": {
+    "summe": 5120,
+    "mittel": 512.0,
+    "median": 512.0,
+    "max": 512,
+    "grenze": 0,
+    "verhaeltnis": 0.25098039215686274
+   },
+   "B2": {
+    "summe": 10220,
+    "mittel": 1022.0,
+    "median": 1022.0,
+    "max": 1022,
+    "grenze": 0,
+    "verhaeltnis": 0.5009803921568627
+   },
+   "B3": {
+    "summe": 15340,
+    "mittel": 1534.0,
+    "median": 1534.0,
+    "max": 1534,
+    "grenze": 0,
+    "verhaeltnis": 0.7519607843137255
+   },
+   "scan_B1_mittel": 32492.1
+  },
+  {
+   "reihe": 2,
+   "familie": "Stern",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 10,
+   "n_ist": 1024,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 81840,
+    "mittel": 8184.0,
+    "median": 8184.0,
+    "max": 8184
+   },
+   "B1": {
+    "summe": 20480,
+    "mittel": 2048.0,
+    "median": 2048.0,
+    "max": 2048,
+    "grenze": 0,
+    "verhaeltnis": 0.25024437927663734
+   },
+   "B2": {
+    "summe": 40940,
+    "mittel": 4094.0,
+    "median": 4094.0,
+    "max": 4094,
+    "grenze": 0,
+    "verhaeltnis": 0.5002443792766373
+   },
+   "B3": {
+    "summe": 61420,
+    "mittel": 6142.0,
+    "median": 6142.0,
+    "max": 6142,
+    "grenze": 0,
+    "verhaeltnis": 0.7504887585532747
+   },
+   "scan_B1_mittel": 523357.3
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2094,
+    "mittel": 52.35,
+    "median": 53.0,
+    "max": 58
+   },
+   "B1": {
+    "summe": 809,
+    "mittel": 20.225,
+    "median": 20.0,
+    "max": 27,
+    "grenze": 0,
+    "verhaeltnis": 0.386341929321872
+   },
+   "B2": {
+    "summe": 1242,
+    "mittel": 31.05,
+    "median": 31.0,
+    "max": 34,
+    "grenze": 0,
+    "verhaeltnis": 0.5931232091690545
+   },
+   "B3": {
+    "summe": 1898,
+    "mittel": 47.45,
+    "median": 47.0,
+    "max": 54,
+    "grenze": 0,
+    "verhaeltnis": 0.9063992359121299
+   },
+   "scan_B1_mittel": 19.7,
+   "perm": {
+    "mittel": 12652.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4711,
+    "mittel": 117.775,
+    "median": 119.0,
+    "max": 124
+   },
+   "B1": {
+    "summe": 2972,
+    "mittel": 74.3,
+    "median": 43.5,
+    "max": 921,
+    "grenze": 0,
+    "verhaeltnis": 0.6308639354701762
+   },
+   "B2": {
+    "summe": 2780,
+    "mittel": 69.5,
+    "median": 66.0,
+    "max": 195,
+    "grenze": 0,
+    "verhaeltnis": 0.5901082572702187
+   },
+   "B3": {
+    "summe": 3963,
+    "mittel": 99.075,
+    "median": 98.0,
+    "max": 115,
+    "grenze": 0,
+    "verhaeltnis": 0.8412226703459987
+   },
+   "scan_B1_mittel": 127.825
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 9553,
+    "mittel": 238.825,
+    "median": 239.0,
+    "max": 248
+   },
+   "B1": {
+    "summe": 3973,
+    "mittel": 99.325,
+    "median": 87.0,
+    "max": 379,
+    "grenze": 0,
+    "verhaeltnis": 0.41589029624201823
+   },
+   "B2": {
+    "summe": 5812,
+    "mittel": 145.3,
+    "median": 135.0,
+    "max": 387,
+    "grenze": 0,
+    "verhaeltnis": 0.6083952685020413
+   },
+   "B3": {
+    "summe": 8528,
+    "mittel": 213.2,
+    "median": 199.0,
+    "max": 273,
+    "grenze": 0,
+    "verhaeltnis": 0.8927038626609443
+   },
+   "scan_B1_mittel": 131.25
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 19627,
+    "mittel": 490.675,
+    "median": 490.0,
+    "max": 506
+   },
+   "B1": {
+    "summe": 8716,
+    "mittel": 217.9,
+    "median": 199.0,
+    "max": 553,
+    "grenze": 0,
+    "verhaeltnis": 0.4440821317572731
+   },
+   "B2": {
+    "summe": 11195,
+    "mittel": 279.875,
+    "median": 272.0,
+    "max": 402,
+    "grenze": 0,
+    "verhaeltnis": 0.5703877311866307
+   },
+   "B3": {
+    "summe": 16439,
+    "mittel": 410.975,
+    "median": 401.0,
+    "max": 469,
+    "grenze": 0,
+    "verhaeltnis": 0.8375706934325164
+   },
+   "scan_B1_mittel": 298.825
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 39536,
+    "mittel": 988.4,
+    "median": 989.0,
+    "max": 1013
+   },
+   "B1": {
+    "summe": 38018,
+    "mittel": 950.45,
+    "median": 368.0,
+    "max": 22790,
+    "grenze": 0,
+    "verhaeltnis": 0.9616046135167948
+   },
+   "B2": {
+    "summe": 21863,
+    "mittel": 546.575,
+    "median": 545.0,
+    "max": 598,
+    "grenze": 0,
+    "verhaeltnis": 0.55298968029138
+   },
+   "B3": {
+    "summe": 33619,
+    "mittel": 840.475,
+    "median": 803.0,
+    "max": 976,
+    "grenze": 0,
+    "verhaeltnis": 0.850338931606637
+   },
+   "scan_B1_mittel": 1787.225
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 79628,
+    "mittel": 1990.7,
+    "median": 1992.5,
+    "max": 2015
+   },
+   "B1": {
+    "summe": 41683,
+    "mittel": 1042.075,
+    "median": 789.0,
+    "max": 8760,
+    "grenze": 0,
+    "verhaeltnis": 0.5234716431406038
+   },
+   "B2": {
+    "summe": 243458,
+    "mittel": 6086.45,
+    "median": 1095.0,
+    "max": 200767,
+    "grenze": 1,
+    "verhaeltnis": 3.0574421057919325
+   },
+   "B3": {
+    "summe": 65283,
+    "mittel": 1632.075,
+    "median": 1607.0,
+    "max": 1863,
+    "grenze": 0,
+    "verhaeltnis": 0.8198498015773346
+   },
+   "scan_B1_mittel": 1605.85
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 319198,
+    "mittel": 7979.95,
+    "median": 7980.0,
+    "max": 8042
+   },
+   "B1": {
+    "summe": 172063,
+    "mittel": 4301.575,
+    "median": 3088.0,
+    "max": 48699,
+    "grenze": 0,
+    "verhaeltnis": 0.5390478637084192
+   },
+   "B2": {
+    "summe": 175560,
+    "mittel": 4389.0,
+    "median": 4387.0,
+    "max": 4419,
+    "grenze": 0,
+    "verhaeltnis": 0.5500034461368806
+   },
+   "B3": {
+    "summe": 260515,
+    "mittel": 6512.875,
+    "median": 6433.5,
+    "max": 7486,
+    "grenze": 0,
+    "verhaeltnis": 0.8161548631257088
+   },
+   "scan_B1_mittel": 8002.075
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 8,
+   "paare_angefragt": 40,
+   "n_ist": 8,
+   "paare": 24,
+   "verworfen": 16,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1262,
+    "mittel": 52.583333333333336,
+    "median": 53.0,
+    "max": 57
+   },
+   "B1": {
+    "summe": 192,
+    "mittel": 8.0,
+    "median": 8.0,
+    "max": 8,
+    "grenze": 0,
+    "verhaeltnis": 0.15213946117274169
+   },
+   "B2": {
+    "summe": 192,
+    "mittel": 8.0,
+    "median": 8.0,
+    "max": 8,
+    "grenze": 0,
+    "verhaeltnis": 0.15213946117274169
+   },
+   "B3": {
+    "summe": 192,
+    "mittel": 8.0,
+    "median": 8.0,
+    "max": 8,
+    "grenze": 0,
+    "verhaeltnis": 0.15213946117274169
+   },
+   "scan_B1_mittel": 0.0,
+   "perm": {
+    "mittel": 40320.0,
+    "paare": 5
+   }
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 16,
+   "paare_angefragt": 40,
+   "n_ist": 16,
+   "paare": 38,
+   "verworfen": 2,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4476,
+    "mittel": 117.78947368421052,
+    "median": 118.0,
+    "max": 124
+   },
+   "B1": {
+    "summe": 2669,
+    "mittel": 70.23684210526316,
+    "median": 16.0,
+    "max": 1133,
+    "grenze": 0,
+    "verhaeltnis": 0.5962913315460232
+   },
+   "B2": {
+    "summe": 1049,
+    "mittel": 27.605263157894736,
+    "median": 16.0,
+    "max": 122,
+    "grenze": 0,
+    "verhaeltnis": 0.23436103663985702
+   },
+   "B3": {
+    "summe": 1259,
+    "mittel": 33.13157894736842,
+    "median": 16.0,
+    "max": 96,
+    "grenze": 0,
+    "verhaeltnis": 0.28127792672028595
+   },
+   "scan_B1_mittel": 129.55263157894737
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 32,
+   "paare_angefragt": 40,
+   "n_ist": 32,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 9527,
+    "mittel": 238.175,
+    "median": 237.5,
+    "max": 251
+   },
+   "B1": {
+    "summe": 1820,
+    "mittel": 45.5,
+    "median": 32.0,
+    "max": 305,
+    "grenze": 0,
+    "verhaeltnis": 0.19103600293901543
+   },
+   "B2": {
+    "summe": 1676,
+    "mittel": 41.9,
+    "median": 32.0,
+    "max": 229,
+    "grenze": 0,
+    "verhaeltnis": 0.1759210664427417
+   },
+   "B3": {
+    "summe": 1922,
+    "mittel": 48.05,
+    "median": 32.0,
+    "max": 196,
+    "grenze": 0,
+    "verhaeltnis": 0.20174241629054268
+   },
+   "scan_B1_mittel": 22.175
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 64,
+   "paare_angefragt": 40,
+   "n_ist": 64,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 19691,
+    "mittel": 492.275,
+    "median": 492.0,
+    "max": 509
+   },
+   "B1": {
+    "summe": 4339,
+    "mittel": 108.475,
+    "median": 64.0,
+    "max": 451,
+    "grenze": 0,
+    "verhaeltnis": 0.220354476664466
+   },
+   "B2": {
+    "summe": 3452,
+    "mittel": 86.3,
+    "median": 64.0,
+    "max": 196,
+    "grenze": 0,
+    "verhaeltnis": 0.1753085165811792
+   },
+   "B3": {
+    "summe": 4476,
+    "mittel": 111.9,
+    "median": 64.0,
+    "max": 382,
+    "grenze": 0,
+    "verhaeltnis": 0.22731196993550354
+   },
+   "scan_B1_mittel": 70.95
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 128,
+   "paare_angefragt": 40,
+   "n_ist": 128,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 39585,
+    "mittel": 989.625,
+    "median": 990.0,
+    "max": 1005
+   },
+   "B1": {
+    "summe": 5318,
+    "mittel": 132.95,
+    "median": 128.0,
+    "max": 326,
+    "grenze": 0,
+    "verhaeltnis": 0.13434381710243778
+   },
+   "B2": {
+    "summe": 5374,
+    "mittel": 134.35,
+    "median": 128.0,
+    "max": 382,
+    "grenze": 0,
+    "verhaeltnis": 0.13575849437918402
+   },
+   "B3": {
+    "summe": 5758,
+    "mittel": 143.95,
+    "median": 128.0,
+    "max": 766,
+    "grenze": 0,
+    "verhaeltnis": 0.14545913856258683
+   },
+   "scan_B1_mittel": 5.3
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 256,
+   "paare_angefragt": 40,
+   "n_ist": 256,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 79552,
+    "mittel": 1988.8,
+    "median": 1988.5,
+    "max": 2016
+   },
+   "B1": {
+    "summe": 13448,
+    "mittel": 336.2,
+    "median": 256.0,
+    "max": 1976,
+    "grenze": 0,
+    "verhaeltnis": 0.16904666130329848
+   },
+   "B2": {
+    "summe": 11932,
+    "mittel": 298.3,
+    "median": 256.0,
+    "max": 916,
+    "grenze": 0,
+    "verhaeltnis": 0.14998994368463395
+   },
+   "B3": {
+    "summe": 13600,
+    "mittel": 340.0,
+    "median": 256.0,
+    "max": 1560,
+    "grenze": 0,
+    "verhaeltnis": 0.17095736122284794
+   },
+   "scan_B1_mittel": 134.3
+  },
+  {
+   "reihe": 2,
+   "familie": "Raupe",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 1024,
+   "paare_angefragt": 40,
+   "n_ist": 1024,
+   "paare": 40,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 319386,
+    "mittel": 7984.65,
+    "median": 7981.5,
+    "max": 8027
+   },
+   "B1": {
+    "summe": 56697,
+    "mittel": 1417.425,
+    "median": 1024.0,
+    "max": 6730,
+    "grenze": 0,
+    "verhaeltnis": 0.17751873908061092
+   },
+   "B2": {
+    "summe": 49154,
+    "mittel": 1228.85,
+    "median": 1024.0,
+    "max": 3077,
+    "grenze": 0,
+    "verhaeltnis": 0.1539015485963693
+   },
+   "B3": {
+    "summe": 58367,
+    "mittel": 1459.175,
+    "median": 1024.0,
+    "max": 6146,
+    "grenze": 0,
+    "verhaeltnis": 0.1827475218074681
+   },
+   "scan_B1_mittel": 699.2
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 16,
+   "paare_angefragt": 10,
+   "n_ist": 13,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 872,
+    "mittel": 87.2,
+    "median": 86.5,
+    "max": 91
+   },
+   "B1": {
+    "summe": 566,
+    "mittel": 56.6,
+    "median": 51.5,
+    "max": 130,
+    "grenze": 0,
+    "verhaeltnis": 0.6490825688073395
+   },
+   "B2": {
+    "summe": 1630,
+    "mittel": 163.0,
+    "median": 144.5,
+    "max": 323,
+    "grenze": 0,
+    "verhaeltnis": 1.8692660550458715
+   },
+   "B3": {
+    "summe": 781,
+    "mittel": 78.1,
+    "median": 78.0,
+    "max": 80,
+    "grenze": 0,
+    "verhaeltnis": 0.8956422018348624
+   },
+   "scan_B1_mittel": 95.3
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 32,
+   "paare_angefragt": 10,
+   "n_ist": 27,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1761,
+    "mittel": 176.1,
+    "median": 176.5,
+    "max": 178
+   },
+   "B1": {
+    "summe": 5013,
+    "mittel": 501.3,
+    "median": 368.0,
+    "max": 1229,
+    "grenze": 0,
+    "verhaeltnis": 2.8466780238500853
+   },
+   "B2": {
+    "summe": 32163,
+    "mittel": 3216.3,
+    "median": 2151.0,
+    "max": 7669,
+    "grenze": 0,
+    "verhaeltnis": 18.26405451448041
+   },
+   "B3": {
+    "summe": 1634,
+    "mittel": 163.4,
+    "median": 163.5,
+    "max": 166,
+    "grenze": 0,
+    "verhaeltnis": 0.9278818852924475
+   },
+   "scan_B1_mittel": 1117.6
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 64,
+   "paare_angefragt": 10,
+   "n_ist": 59,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 3754,
+    "mittel": 375.4,
+    "median": 374.5,
+    "max": 384
+   },
+   "B1": {
+    "summe": 150432,
+    "mittel": 15043.2,
+    "median": 9796.5,
+    "max": 59442,
+    "grenze": 0,
+    "verhaeltnis": 40.072456046883325
+   },
+   "B2": {
+    "summe": 753535,
+    "mittel": 75353.5,
+    "median": 51440.0,
+    "max": 200176,
+    "grenze": 2,
+    "verhaeltnis": 200.72855620671285
+   },
+   "B3": {
+    "summe": 3553,
+    "mittel": 355.3,
+    "median": 355.0,
+    "max": 360,
+    "grenze": 0,
+    "verhaeltnis": 0.9464571124134257
+   },
+   "scan_B1_mittel": 35996.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 128,
+   "paare_angefragt": 10,
+   "n_ist": 124,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 7777,
+    "mittel": 777.7,
+    "median": 775.5,
+    "max": 790
+   },
+   "B1": {
+    "summe": 1717940,
+    "mittel": 171794.0,
+    "median": 200125.0,
+    "max": 200125,
+    "grenze": 8,
+    "verhaeltnis": 220.9000900090009
+   },
+   "B2": {
+    "summe": 1684392,
+    "mittel": 168439.2,
+    "median": 200371.0,
+    "max": 200371,
+    "grenze": 8,
+    "verhaeltnis": 216.5863443487206
+   },
+   "B3": {
+    "summe": 7479,
+    "mittel": 747.9,
+    "median": 748.5,
+    "max": 753,
+    "grenze": 0,
+    "verhaeltnis": 0.9616818824739617
+   },
+   "scan_B1_mittel": 403001.5
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 256,
+   "paare_angefragt": 10,
+   "n_ist": 243,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 15131,
+    "mittel": 1513.1,
+    "median": 1511.0,
+    "max": 1521
+   },
+   "B1": {
+    "summe": 2002440,
+    "mittel": 200244.0,
+    "median": 200244.0,
+    "max": 200244,
+    "grenze": 10,
+    "verhaeltnis": 132.34022866961865
+   },
+   "B2": {
+    "summe": 2007280,
+    "mittel": 200728.0,
+    "median": 200728.0,
+    "max": 200728,
+    "grenze": 10,
+    "verhaeltnis": 132.66010177780714
+   },
+   "B3": {
+    "summe": 14676,
+    "mittel": 1467.6,
+    "median": 1468.5,
+    "max": 1479,
+    "grenze": 0,
+    "verhaeltnis": 0.9699292842508757
+   },
+   "scan_B1_mittel": 425934.2
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "isomorph",
+   "n": 1024,
+   "paare_angefragt": 10,
+   "n_ist": 995,
+   "paare": 10,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 60958,
+    "mittel": 6095.8,
+    "median": 6096.0,
+    "max": 6113
+   },
+   "B1": {
+    "summe": 2009960,
+    "mittel": 200996.0,
+    "median": 200996.0,
+    "max": 200996,
+    "grenze": 10,
+    "verhaeltnis": 32.97286656386365
+   },
+   "B2": {
+    "summe": 1830834,
+    "mittel": 183083.4,
+    "median": 202984.0,
+    "max": 202984,
+    "grenze": 9,
+    "verhaeltnis": 30.034351520719184
+   },
+   "B3": {
+    "summe": 59822,
+    "mittel": 5982.2,
+    "median": 5983.5,
+    "max": 5994,
+    "grenze": 0,
+    "verhaeltnis": 0.9813642179861544
+   },
+   "scan_B1_mittel": 410841.9
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 16,
+   "paare_angefragt": 6,
+   "n_ist": 13,
+   "paare": 6,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 526,
+    "mittel": 87.66666666666667,
+    "median": 87.0,
+    "max": 90
+   },
+   "B1": {
+    "summe": 555,
+    "mittel": 92.5,
+    "median": 75.0,
+    "max": 142,
+    "grenze": 0,
+    "verhaeltnis": 1.0551330798479088
+   },
+   "B2": {
+    "summe": 1002,
+    "mittel": 167.0,
+    "median": 167.0,
+    "max": 167,
+    "grenze": 0,
+    "verhaeltnis": 1.9049429657794676
+   },
+   "B3": {
+    "summe": 543,
+    "mittel": 90.5,
+    "median": 92.0,
+    "max": 111,
+    "grenze": 0,
+    "verhaeltnis": 1.032319391634981
+   },
+   "scan_B1_mittel": 166.5
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 32,
+   "paare_angefragt": 6,
+   "n_ist": 27,
+   "paare": 6,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 1062,
+    "mittel": 177.0,
+    "median": 177.0,
+    "max": 180
+   },
+   "B1": {
+    "summe": 20336,
+    "mittel": 3389.3333333333335,
+    "median": 3341.0,
+    "max": 4358,
+    "grenze": 0,
+    "verhaeltnis": 19.148775894538606
+   },
+   "B2": {
+    "summe": 53256,
+    "mittel": 8876.0,
+    "median": 8876.0,
+    "max": 8876,
+    "grenze": 0,
+    "verhaeltnis": 50.14689265536723
+   },
+   "B3": {
+    "summe": 1111,
+    "mittel": 185.16666666666666,
+    "median": 179.0,
+    "max": 221,
+    "grenze": 0,
+    "verhaeltnis": 1.0461393596986817
+   },
+   "scan_B1_mittel": 8134.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 64,
+   "paare_angefragt": 6,
+   "n_ist": 59,
+   "paare": 6,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2260,
+    "mittel": 376.6666666666667,
+    "median": 377.0,
+    "max": 381
+   },
+   "B1": {
+    "summe": 1200360,
+    "mittel": 200060.0,
+    "median": 200060.0,
+    "max": 200060,
+    "grenze": 6,
+    "verhaeltnis": 531.1327433628319
+   },
+   "B2": {
+    "summe": 1201056,
+    "mittel": 200176.0,
+    "median": 200176.0,
+    "max": 200176,
+    "grenze": 6,
+    "verhaeltnis": 531.4407079646018
+   },
+   "B3": {
+    "summe": 7656,
+    "mittel": 1276.0,
+    "median": 1308.0,
+    "max": 1590,
+    "grenze": 0,
+    "verhaeltnis": 3.3876106194690268
+   },
+   "scan_B1_mittel": 446450.3333333333
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 128,
+   "paare_angefragt": 3,
+   "n_ist": 124,
+   "paare": 3,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 2355,
+    "mittel": 785.0,
+    "median": 787,
+    "max": 790
+   },
+   "B1": {
+    "summe": 600375,
+    "mittel": 200125.0,
+    "median": 200125,
+    "max": 200125,
+    "grenze": 3,
+    "verhaeltnis": 254.93630573248407
+   },
+   "B2": {
+    "summe": 601113,
+    "mittel": 200371.0,
+    "median": 200371,
+    "max": 200371,
+    "grenze": 3,
+    "verhaeltnis": 255.24968152866242
+   },
+   "B3": {
+    "summe": 481025,
+    "mittel": 160341.66666666666,
+    "median": 165928,
+    "max": 200619,
+    "grenze": 1,
+    "verhaeltnis": 204.25690021231424
+   },
+   "scan_B1_mittel": 444253.0
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 256,
+   "paare_angefragt": 3,
+   "n_ist": 243,
+   "paare": 3,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 4545,
+    "mittel": 1515.0,
+    "median": 1520,
+    "max": 1526
+   },
+   "B1": {
+    "summe": 600732,
+    "mittel": 200244.0,
+    "median": 200244,
+    "max": 200244,
+    "grenze": 3,
+    "verhaeltnis": 132.17425742574258
+   },
+   "B2": {
+    "summe": 602184,
+    "mittel": 200728.0,
+    "median": 200728,
+    "max": 200728,
+    "grenze": 3,
+    "verhaeltnis": 132.49372937293728
+   },
+   "B3": {
+    "summe": 603642,
+    "mittel": 201214.0,
+    "median": 201214,
+    "max": 201214,
+    "grenze": 3,
+    "verhaeltnis": 132.81452145214521
+   },
+   "scan_B1_mittel": 422881.3333333333
+  },
+  {
+   "reihe": 2,
+   "familie": "Spinne",
+   "paartyp": "gleiche Gradfolge, nicht isomorph",
+   "n": 1024,
+   "paare_angefragt": 3,
+   "n_ist": 995,
+   "paare": 3,
+   "verworfen": 0,
+   "ergebnis_falsch": 0,
+   "ahu": {
+    "summe": 18400,
+    "mittel": 6133.333333333333,
+    "median": 6129,
+    "max": 6148
+   },
+   "B1": {
+    "summe": 602988,
+    "mittel": 200996.0,
+    "median": 200996,
+    "max": 200996,
+    "grenze": 3,
+    "verhaeltnis": 32.77108695652174
+   },
+   "B2": {
+    "summe": 608952,
+    "mittel": 202984.0,
+    "median": 202984,
+    "max": 202984,
+    "grenze": 3,
+    "verhaeltnis": 33.095217391304345
+   },
+   "B3": {
+    "summe": 614922,
+    "mittel": 204974.0,
+    "median": 204974,
+    "max": 204974,
+    "grenze": 3,
+    "verhaeltnis": 33.419673913043475
+   },
+   "scan_B1_mittel": 410987.3333333333
+  }
+ ],
+ "haerte": {
+  "Gabel": [
+   {
+    "typ": "Gabel",
+    "k": 4,
+    "n": 37,
+    "ahu": 234,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 389,
+      "ergebnis": false,
+      "ebene1": 8,
+      "kopie": 84,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 234,
+      "ergebnis": false,
+      "ebene1": 24
+     },
+     "B3": {
+      "schritte": 308,
+      "ergebnis": false,
+      "ebene1": 24,
+      "kopie": 220,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 5,
+    "n": 46,
+    "ahu": 291,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 1306,
+      "ergebnis": false,
+      "ebene1": 4,
+      "kopie": 166,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 822,
+      "ergebnis": false,
+      "ebene1": 120
+     },
+     "B3": {
+      "schritte": 914,
+      "ergebnis": false,
+      "ebene1": 120,
+      "kopie": 274,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 6,
+    "n": 55,
+    "ahu": 348,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 7173,
+      "ergebnis": false,
+      "ebene1": 12,
+      "kopie": 124,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 4640,
+      "ergebnis": false,
+      "ebene1": 720
+     },
+     "B3": {
+      "schritte": 4750,
+      "ergebnis": false,
+      "ebene1": 720,
+      "kopie": 328,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 7,
+    "n": 64,
+    "ahu": 410,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 54091,
+      "ergebnis": false,
+      "ebene1": 14,
+      "kopie": 149,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 34050,
+      "ergebnis": false,
+      "ebene1": 5040
+     },
+     "B3": {
+      "schritte": 34178,
+      "ergebnis": false,
+      "ebene1": 5040,
+      "kopie": 382,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 8,
+    "n": 73,
+    "ahu": 470,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 474514,
+      "ergebnis": false,
+      "ebene1": 48,
+      "kopie": 191,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 291258,
+      "ergebnis": false,
+      "ebene1": 40320
+     },
+     "B3": {
+      "schritte": 291404,
+      "ergebnis": false,
+      "ebene1": 40320,
+      "kopie": 436,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 9,
+    "n": 82,
+    "ahu": 528,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000083,
+      "ergebnis": null,
+      "ebene1": 12,
+      "kopie": 170,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 2801054,
+      "ergebnis": false,
+      "ebene1": 362880
+     },
+     "B3": {
+      "schritte": 2801218,
+      "ergebnis": false,
+      "ebene1": 362880,
+      "kopie": 490,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 10,
+    "n": 91,
+    "ahu": 586,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000092,
+      "ergebnis": null,
+      "ebene1": 5,
+      "kopie": 213,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 3000272,
+      "ergebnis": null,
+      "ebene1": 343910
+     },
+     "B3": {
+      "schritte": 3000454,
+      "ergebnis": null,
+      "ebene1": 343910,
+      "kopie": 544,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 11,
+    "n": 100,
+    "ahu": 638,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000101,
+      "ergebnis": null,
+      "ebene1": 2,
+      "kopie": 212,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 3000299,
+      "ergebnis": null,
+      "ebene1": 806822
+     },
+     "B3": {
+      "schritte": 3000499,
+      "ergebnis": null,
+      "ebene1": 806822,
+      "kopie": 598,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Gabel",
+    "k": 12,
+    "n": 109,
+    "ahu": 705,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000110,
+      "ergebnis": null,
+      "ebene1": 1,
+      "kopie": 232,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 3000326,
+      "ergebnis": null,
+      "ebene1": 283469
+     },
+     "B3": {
+      "schritte": 3000544,
+      "ergebnis": null,
+      "ebene1": 283469,
+      "kopie": 652,
+      "kopie_ergebnis": true
+     }
+    }
+   }
+  ],
+  "Spinne": [
+   {
+    "typ": "Spinne",
+    "k": 4,
+    "n": 19,
+    "ahu": 118,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 53,
+      "ergebnis": false,
+      "ebene1": 4,
+      "kopie": 56,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 276,
+      "ergebnis": false,
+      "ebene1": 24
+     },
+     "B3": {
+      "schritte": 98,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 114,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 5,
+    "n": 23,
+    "ahu": 149,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 342,
+      "ergebnis": false,
+      "ebene1": 14,
+      "kopie": 60,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 1353,
+      "ergebnis": false,
+      "ebene1": 120
+     },
+     "B3": {
+      "schritte": 132,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 138,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 6,
+    "n": 27,
+    "ahu": 183,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 4273,
+      "ergebnis": false,
+      "ebene1": 6,
+      "kopie": 1055,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 8876,
+      "ergebnis": false,
+      "ebene1": 720
+     },
+     "B3": {
+      "schritte": 158,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 161,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 7,
+    "n": 31,
+    "ahu": 204,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 56647,
+      "ergebnis": false,
+      "ebene1": 7,
+      "kopie": 71,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 69231,
+      "ergebnis": false,
+      "ebene1": 5040
+     },
+     "B3": {
+      "schritte": 350,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 184,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 8,
+    "n": 35,
+    "ahu": 243,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 276701,
+      "ergebnis": false,
+      "ebene1": 8,
+      "kopie": 5757,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 613704,
+      "ergebnis": false,
+      "ebene1": 40320
+     },
+     "B3": {
+      "schritte": 498,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 216,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 9,
+    "n": 39,
+    "ahu": 272,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 1840965,
+      "ergebnis": false,
+      "ebene1": 9,
+      "kopie": 117548,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 3000116,
+      "ergebnis": null,
+      "ebene1": 185293
+     },
+     "B3": {
+      "schritte": 6383,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 236,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 10,
+    "n": 43,
+    "ahu": 288,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000044,
+      "ergebnis": null,
+      "ebene1": 2,
+      "kopie": 3000044,
+      "kopie_ergebnis": null
+     },
+     "B2": {
+      "schritte": 3000128,
+      "ergebnis": null,
+      "ebene1": 165460
+     },
+     "B3": {
+      "schritte": 32468,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 264,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 11,
+    "n": 47,
+    "ahu": 334,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000048,
+      "ergebnis": null,
+      "ebene1": 1,
+      "kopie": 1149179,
+      "kopie_ergebnis": true
+     },
+     "B2": {
+      "schritte": 3000140,
+      "ergebnis": null,
+      "ebene1": 203828
+     },
+     "B3": {
+      "schritte": 154413,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 288,
+      "kopie_ergebnis": true
+     }
+    }
+   },
+   {
+    "typ": "Spinne",
+    "k": 12,
+    "n": 51,
+    "ahu": 344,
+    "ahu_iso": false,
+    "stufen": {
+     "B1": {
+      "schritte": 3000052,
+      "ergebnis": null,
+      "ebene1": 5,
+      "kopie": 3000052,
+      "kopie_ergebnis": null
+     },
+     "B2": {
+      "schritte": 3000152,
+      "ergebnis": null,
+      "ebene1": 131191
+     },
+     "B3": {
+      "schritte": 1979802,
+      "ergebnis": false,
+      "ebene1": 0,
+      "kopie": 316,
+      "kopie_ergebnis": true
+     }
+    }
+   }
+  ]
+ }
+}
