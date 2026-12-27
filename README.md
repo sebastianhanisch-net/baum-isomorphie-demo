@@ -8,7 +8,7 @@ Interaktive Konzept-Demo zur **Baum-Isomorphie** (Gestalt eines Baums bis auf Um
 
 **Wann sind zwei Bäume dieselbe Gestalt (isomorph), und was kostet die Prüfung?** Antwort in einem Absatz (gemessen; Zählweise der Zufallsbäume: gleichverteilt beschriftet über den Prüfer-Code):
 
-Zwei Bäume sind dieselbe Gestalt, genau wenn ihre Kanonformen mit dem Zentrum als Wurzel gleich sind; wer die Wurzel am Knoten 0 aufhängt, erklärt in der gemessenen Reihe 263 von 300 isomorphen Zufallspaaren (n = 10; erwartet rund 257 ± 6) fälschlich für verschieden. AHU bleibt bei allen gemessenen Familien bei etwa 3 bis 4 Schritten je Knoten und Baum (nach der Zählregel unten); Backtracking mit Filter (B3) braucht bei Zufallsbäumen etwa so viele Schritte wie AHU oder weniger, ohne Filter (B1, B2) bei n = 1024 ein Vielfaches (Einheiten verschieden). Auf dem Pfad (nur B1), der Spinne (isomorph B1 und B2, nicht isomorph alle Stufen) und der gebauten Gabel braucht es ein Vielfaches; bei nicht isomorpher Spinne und bei der Gabel wird die Grenze von 200.000 (live, Raster) beziehungsweise 3.000.000 (eingefrorene Härtefälle) geprüften Kandidaten erreicht.
+Zwei Bäume sind dieselbe Gestalt, genau wenn ihre Kanonformen mit dem Zentrum als Wurzel gleich sind; wer die Wurzel am Knoten 0 aufhängt, erklärt in der gemessenen Reihe 263 von 300 isomorphen Zufallspaaren (n = 10; erwartet rund 257 ± 6) fälschlich für verschieden. AHU bleibt bei allen gemessenen Familien bei etwa 3 bis 4 Schritten je Knoten und Baum (nach der Zählregel unten); Backtracking mit Filter (B3) braucht bei Zufallsbäumen etwa so viele Schritte wie AHU oder weniger (Einheiten verschieden). Ohne Filter (B1, B2) brauchen isomorphe Zufallspaare mit n = 1024 ein Vielfaches; nicht isomorphe (gleiche Gradfolge) brauchen ohne Filter in jeder gemessenen Größe weniger Schritte als AHU und als B3. Der Filter spart also erst bei großen isomorphen Paaren; bis n = 64 braucht B3 auch bei isomorphen Paaren mehr Schritte als B1 und B2. Auf dem Pfad (nur B1), der Spinne (isomorph B1 und B2, nicht isomorph alle Stufen) und der gebauten Gabel braucht es ein Vielfaches; bei nicht isomorpher Spinne und bei der Gabel wird die Grenze von 200.000 (live, Raster) beziehungsweise 3.000.000 (eingefrorene Härtefälle) geprüften Kandidaten erreicht.
 
 Was die Aussage **nicht** sagt: nichts über Wanduhrzeit (Schritte sind je Verfahren verschieden definiert), nichts über Tiefensuche oder „engstes Feld zuerst“ (nicht gebaut), nichts über unbeschriftet gleichgewichtete Zufallsbäume (nicht gemessen), nichts über Zufallsbäume anderer Art (rekursiv wachsende, Such- oder Galton–Watson-Bäume haben andere Formen).
 
@@ -149,7 +149,7 @@ Die Zahlen des Plans stammten von einer belasteten Maschine und sind Erwartungen
 
 ## Verifikation
 
-Die Suite hat **235 Tests**.
+Die Suite hat **236 Tests**.
 
 - **Kern:** Handbeispiele von Hand gerechnet (Prüfer-Code H1, Kanonform von B7 und Pfad aus vier Knoten, H6 die sechs Bäume mit 6 Knoten mit \|Aut\| 2, 2, 2, 6, 8, 120, H8 AHU-Schritte, H10 k! Zuordnungen der Gabel) in `tests/conftest.py`, `tests/test_trees.py`, `tests/test_algorithm.py`.
 - **Orakel:** `tests/test_oracle_baum_isomorphie.py`: eigenes Probieren aller Umbenennungen (n ≤ 8), Gruppieren aller beschrifteten Bäume nach der kleinsten Kantenmenge (n ≤ 6), networkx (`is_isomorphic`, `nonisomorphic_trees`; importorskip), absichtlich eingebaute Fehler (Wurzel am Knoten 0, Kanonform ohne Sortieren) werden gefunden.

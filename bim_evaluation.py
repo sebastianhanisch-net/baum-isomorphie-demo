@@ -291,7 +291,7 @@ def verdict_zaehlen(a):
         zusatz = (f"{ganz(z['gestalten'])} Gestalten nach der Otter-Formel (aus den Zahlen der Wurzelbäume); aufgezählt sind nur n ≤ {C.N_ENUM_FROZEN}, "
                   f"dort stimmen beide Wege überein.")
     if n <= 6:
-        zusatz += " Bis n = 6 hat jede Gestalt eine Symmetrie, es gibt keine asymmetrische."
+        zusatz += " Von n = 2 bis n = 6 hat jede Gestalt eine Symmetrie, es gibt keine asymmetrische."
     mittel = z["mittlere_beschriftungen"]
     return "success", (f"n = {n}: {zusatz} Beschriftet gezählt (jeder benannte Baum einzeln) sind es {ganz(z['beschriftet'])}, im Mittel {dz(float(mittel), 1)} Beschriftungen je Gestalt; "
                        f"gleichgewichtet über die Gestalten (unbeschriftet) zählt jede Gestalt einmal.")
@@ -350,7 +350,7 @@ def verdict_symmetrie(a):
     vergleich = (f" Gegenüber n − 1 = {v['n']} ({dz(vb, 3)} beschriftet, {dz(vu, 3)} unbeschriftet) {_richtung(b, vb)} der beschriftete Anteil und {_richtung(u, vu)} der unbeschriftete."
                  + ("" if b > vb and u > vu else " Die Anteile wachsen also nicht bei jedem n."))
     if n <= 6:
-        return "info", kopf + " Bis n = 6 hat jeder Baum eine Symmetrie: der Anteil ist 1, „fast alle Bäume sind symmetrisch“ sagt hier nichts." + vergleich
+        return "info", kopf + " Von n = 2 bis n = 6 hat jeder Baum eine Symmetrie: der Anteil ist 1, „fast alle Bäume sind symmetrisch“ sagt hier nichts." + vergleich
     stich = (f" Stichprobe: {a['mit']} von {ganz(a['baeume'])} gleichverteilt beschrifteten Zufallsbäumen haben eine Symmetrie ({dz(a['stichprobe'], 3)}; z = {dz(a['z'], 1)} gegen den exakten Wert).")
     art = "success" if abs(a["z"]) < C.Z_SCHWELLE else "warning"
     quelle = "erzeugende Funktionen (live)" if a["quelle"] == "live" else "erzeugende Funktionen, eingefroren"

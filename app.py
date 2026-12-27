@@ -286,15 +286,17 @@ st.subheader("🚧 Wo die Annahmen enden")
 fa = {z["n"]: z for z in T.lade()["falle"]}
 r1 = lambda fam, pt, n: T.kosten_zelle(1, fam, pt, n)  # noqa: E731
 zb = r1("Zufall", C.PAARTYPEN[0], 1024)
+nb = r1("Zufall", C.PAARTYPEN[1], 1024)
+sm = lambda z, s: ("≥ " if z[s]["grenze"] else "") + EV.ganz(round(z[s]["mittel"]))  # noqa: E731
 st.markdown(
     f"""
 | Annahme | Was passiert, wenn sie verletzt ist | Gemessen oder geprüft |
 |---|---|---|
 | **Die Wurzel darf an Knoten 0 hängen.** | Isomorphe Zufallspaare erscheinen verschieden: {fa[10]['falsch_knoten0']} von {fa[10]['paare']} bei n = 10, {fa[200]['falsch_knoten0']} von {fa[200]['paare']} bei n = 200 (eingefroren). | Experiment 1, Zentrum als Wurzel: 0 Fälle. |
 | **Gleiche Gradfolge heißt gleiche Gestalt.** | Es gibt Bäume mit gleicher Gradfolge und verschiedener Gestalt (schon ab n = 6; Beispiel 2: n = 7). | Kanonformen verschieden (Beispiel 2). |
-| **„Fast alle Bäume sind symmetrisch.“** | Gilt erst für große n; bis n = 6 hat jeder Baum eine Symmetrie, der Anteil ist 1. Beschriftet und unbeschriftet sinken und steigen nicht gleichmäßig mit n. | Exakt für n ≤ 100, Stichprobe für n bis 300 (Experiment 3). |
-| **Backtracking ist billiger als AHU.** | Bei Zufallsbäumen mit n = 1024 braucht B2 ein Vielfaches der AHU-Schritte (Summenverhältnis {EV.dz(zb['B2']['verhaeltnis'], 1)} in Messreihe 1, Einheiten verschieden); bei der Spinne ist es noch deutlicher (B1 beim Pfad auch). | Raster Experiment 4 in zwei Messreihen. |
-| **Ein Filter hilft immer.** | B3 mit Größen- und Höhenfilter spart bei Zufallsbäumen gegenüber B1 und B2 viel (nicht gegenüber AHU), versagt aber bei nicht isomorphen Spinnen-Paaren. | Experiment 5. |
+| **„Fast alle Bäume sind symmetrisch.“** | Gilt erst für große n; von n = 2 bis n = 6 hat jeder Baum eine Symmetrie, der Anteil ist 1. Beschriftet und unbeschriftet sinken und steigen nicht gleichmäßig mit n. | Exakt für n ≤ 100, Stichprobe für n bis 300 (Experiment 3). |
+| **Backtracking ist billiger als AHU.** | Bei isomorphen Zufallspaaren mit n = 1024 braucht B2 ein Vielfaches der AHU-Schritte (Summenverhältnis {EV.dz(zb['B2']['verhaeltnis'], 1)} in Messreihe 1, Einheiten verschieden), bei nicht isomorphen liegen B1 bis B3 darunter; bei der Spinne ist es noch deutlicher (B1 beim Pfad auch). | Raster Experiment 4 in zwei Messreihen. |
+| **Ein Filter hilft immer.** | Bei Zufallsbäumen spart der Größen- und Höhenfilter (B3) erst bei großen isomorphen Paaren (n = 1024, Messreihe 1: im Mittel {sm(zb, 'B3')} Schritte gegen {sm(zb, 'B1')} für B1 und {sm(zb, 'B2')} für B2). Bis n = 64 braucht B3 dort mehr Schritte als B1 und B2, bei nicht isomorphen Paaren in jeder gemessenen Größe (n = 1024: {sm(nb, 'B3')} gegen {sm(nb, 'B1')} und {sm(nb, 'B2')}). Bei nicht isomorphen Spinnen-Paaren versagt er. | Experiment 4 (zwei Messreihen) und 5. |
 | **Die gebauten Härtefälle sind typisch.** | Gabel und Spinne sind absichtlich so gebaut, dass Grad, Eltern, Zentrum (und Höhe) nicht unterscheiden; sie sagen nichts über Zufallsbäume. | Ein festes Paar je k. |
 | **Nur Breitensuche.** | Tiefensuche und „engstes Feld zuerst“ sind nicht gemessen; ihre Kosten auf den Härtefällen sind unbekannt. | Nicht gemessen. |
 | **Schritte sind Zeit.** | Es sind keine Sekunden; verschiedene Verfahren zählen verschiedene Einheiten, Verhältnisse sind nur Größenordnungen. | Zählregeln in den Quelldateien und Tests. |

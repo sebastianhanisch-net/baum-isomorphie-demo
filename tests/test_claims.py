@@ -33,6 +33,21 @@ def verh(reihe, fam, pt, n, stufe):
     return z[stufe]["verhaeltnis"]
 
 
+def test_filter_spart_erst_bei_grossen_isomorphen_zufallspaaren():
+    for reihe in (1, 2):
+        for n in NS:
+            z = kz(reihe, "Zufall", NICHT_ISO, n)
+            assert z["B3"]["mittel"] > max(z["B1"]["mittel"], z["B2"]["mittel"]), (reihe, n)
+            assert max(z[s]["mittel"] for s in ("B1", "B2", "B3")) < z["ahu"]["mittel"], (reihe, n)
+            if n <= 64:
+                z = kz(reihe, "Zufall", ISO, n)
+                assert z["B3"]["mittel"] > max(z["B1"]["mittel"], z["B2"]["mittel"]), (reihe, n)
+        z = kz(reihe, "Zufall", ISO, 1024)
+        assert z["B3"]["mittel"] < min(z["B1"]["mittel"], z["B2"]["mittel"])
+    assert "Der Filter spart also erst bei großen isomorphen Paaren" in README
+    assert "spart bei Zufallsbäumen gegenüber B1 und B2 viel" not in APP
+
+
 def zeile(reihe, fam, pt, n):
     z = kz(reihe, fam, pt, n)
 

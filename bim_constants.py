@@ -98,7 +98,7 @@ PRESET_HELP = {
     "Zwei Zentren (Pfad aus vier Knoten)": "Der Pfad hat zwei Zentren; die zweite Fassung ist anders benannt. Mit Wurzel Knoten 0 kommen verschiedene Formen heraus, mit dem Zentrum gleiche.",
     "Gestalten zählen: n = 12": "Zählt die freien Bäume mit zwölf Knoten: 551 Gestalten (Otter-Formel und Aufzählung aller Wurzelbäume), dagegen 12^10 beschriftete Bäume.",
     "Symmetrie: n = 9 gegen n = 8": "Anteil der Bäume mit einer Symmetrie bei n = 9, daneben n = 8: der Anteil steigt nicht gleichmäßig mit n.",
-    "Ohne Effekt: n = 6, jeder Baum symmetrisch": "Bis n = 6 hat jeder Baum eine Symmetrie (Anteil 1,000): „fast alle“ sagt hier nichts. Zählen mit n = 6 zeigt die sechs Gestalten.",
+    "Ohne Effekt: n = 6, jeder Baum symmetrisch": "Von n = 2 bis n = 6 hat jeder Baum eine Symmetrie (Anteil 1,000): „fast alle“ sagt hier nichts. Zählen mit n = 6 zeigt die sechs Gestalten.",
     "Zufallsbäume n = 256, isomorph": "Zufallsbäume mit rund 256 Knoten, zweiter Baum eine umbenannte Kopie: Backtracking mit Größen- und Höhenfilter braucht Schritte in derselben Größenordnung wie AHU.",
     "Härtefall Gabel k = 10": "Zehn vertauschbare Äste, die sich erst tief unterscheiden: Backtracking erreicht die Grenze von 200.000 geprüften Kandidaten, AHU braucht unter tausend Schritte.",
     "Härtefall Spinne k = 9": "Neun Beine, ein Paar mit gleicher Gradfolge, gleichem Zentrum und gleicher Höhe: auch der Größen- und Höhenfilter wächst stark mit k.",
